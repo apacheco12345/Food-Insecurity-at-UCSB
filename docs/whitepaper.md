@@ -100,6 +100,42 @@ height="400"
 style={{ width: '100%', border: 'none' }}
 ></iframe>
 </TabItem>
+ <TabItem value="o3" label="Friends and family" default>
+    <iframe
+        title="During a typical week at UCSB, how frequently do you get your food from Family or Friends"
+        aria-label="Grouped column chart"
+        src="https://datawrapper.dwcdn.net/ecvDS/"
+        height="476"
+        style={{ width: '100%', border: 'none' }}
+  ></iframe>
+</TabItem>
+ <TabItem value="o4" label="Food delivery services" default>
+    <iframe
+        title="During a typical week at UCSB, how frequently do you get your food from Food Delivery Services"
+        aria-label="Grouped column chart"
+        src="https://datawrapper.dwcdn.net/AFNZ4/"
+        height="476"
+        style={{ width: '100%', border: 'none' }}
+  ></iframe>
+</TabItem>
+ <TabItem value="o5" label="Grocery stores" default>
+    <iframe
+        title="During a typical week at UCSB, how frequently do you get your food from Grocery Stores"
+        aria-label="Grouped column chart"
+        src="https://datawrapper.dwcdn.net/N7RAk/"
+        height="476"
+        style={{ width: '100%', border: 'none' }}
+  ></iframe>
+</TabItem>
+ <TabItem value="o6" label="Restaurants or Takeout" default>
+    <iframe
+        title="During a typical week at UCSB, how frequently do you get your food from Restaurants or Takeout"
+        aria-label="Grouped column chart"
+        src="https://datawrapper.dwcdn.net/L7N1f/"
+        height="476"
+        style={{ width: '100%', border: 'none' }}
+  ></iframe>
+</TabItem>
 </Tabs>
 
 
