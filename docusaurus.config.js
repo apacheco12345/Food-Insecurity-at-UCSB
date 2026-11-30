@@ -60,7 +60,7 @@ const config = {
             label: 'Table of Contents',
           },
           {
-            href: 'https://github.com/apacheco12345/TuesdayClass',
+            href: 'https://github.com/apacheco12345/Food-Insecurity-at-UCSB',
             label: 'GitHub',
             position: 'right',
           },
