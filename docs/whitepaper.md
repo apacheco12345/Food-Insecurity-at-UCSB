@@ -143,6 +143,27 @@ In terms of food habits, most of our respondents agreed to buying and cooking th
 
 In terms of indications of food insecurity, about 30% agreed to some extent that they were worried of running out of food before they could afford more. These results were from a scaled question (1 being never and 5 being always) and only people who reported a 3 or above were counted in these results. About 15% agreed to eating less to avoid running out of food before they could afford more. When looking at the results of the previous two questions, about 30% (12 students) of our total participants displayed at least one sign of food insecurity.
 
+<Tabs>
+<TabItem value="q1" label="Worried About Affording Food" default>
+<iframe
+title="Thinking about your past 30 days, have you often worried about running out of food before you could afford more?"
+aria-label="Grouped column chart"
+src="https://datawrapper.dwcdn.net/YFaYz/"
+height="476"
+style={{ width: '100%', border: 'none' }}
+></iframe>
+</TabItem>
+<TabItem value="q2" label="Ate Less Due to Food Affordability">
+<iframe
+title="During the past 30 days have you eaten less because you weren't able to afford food?"
+aria-label="Bar chart"
+src="https://datawrapper.dwcdn.net/5tKBE/"
+height="400"
+style={{ width: '100%', border: 'none' }}
+></iframe>
+</TabItem>
+</Tabs>
+
 In terms of awareness of resources, almost everyone, 95%, were familiar with CalFresh and 92% with the A.S. Food Bank. Outside of those two resources, awareness decreases. Only about 50% were familiar with the Basic Needs Office and only 24% were familiar with the Miramar Food Pantry.
 
 When comparing awareness to students actually using them, all 12 of the participants who displayed at least one sign of food insecurity had heard of the A.S. food bank but 75% of them said that they had never or rarely used it this year. None of them had used the Basic Needs Advising Center, the Miramar Pantry or meal-swipe donations. The one exception was CalFresh as about 83% of the 12 students had used their CalFresh benefits often or very often. We believe this could be because CalFresh is used through EBT cards which can be used very easily at a normal grocery store and fits easily into a student's regular routine while the food pantries are only open on certain dates and times in certain places.
