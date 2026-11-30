@@ -8,9 +8,9 @@ const config = {
   future: {},
 
   url: 'https://apacheco12345.github.io',
-  baseUrl: '/TuesdayClass/',
+  baseUrl: '/Food-Insecurity-at-UCSB/',
   organizationName: 'apacheco12345',
-  projectName: 'TuesdayClass',
+  projectName: 'Food-Insecurity-at-UCSB',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
