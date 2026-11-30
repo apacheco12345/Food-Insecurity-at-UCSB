@@ -158,7 +158,7 @@ style={{ width: '100%', border: 'none' }}
 title="During the past 30 days have you eaten less because you weren't able to afford food?"
 aria-label="Bar chart"
 src="https://datawrapper.dwcdn.net/5tKBE/"
-height="400"
+height="476"
 style={{ width: '100%', border: 'none' }}
 ></iframe>
 </TabItem>
