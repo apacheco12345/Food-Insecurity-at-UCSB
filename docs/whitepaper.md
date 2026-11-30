@@ -5,6 +5,8 @@ hide_title: true
 hide_table_of_contents: true
 description: "A white paper on closing the gap between awareness and use of food resources at UC Santa Barbara, with student survey results and a plan for pop-up events."
 ---
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 # Food Insecurity at UCSB: Closing the Gap Between Awareness and Use
 
@@ -79,6 +81,27 @@ To analyze the responses, we pulled the responses from the Google Forms data int
 ### 3.1 Results {#results}
 
 From these responses, we found the following results:
+<Tabs>
+  <TabItem value="o1" label="Campus dining halls" default>
+    <iframe
+        title="During a typical week at UCSB, how frequently do you get your food from Campus Dining Halls"
+        aria-label="Grouped column chart"
+        src="https://datawrapper.dwcdn.net/DtNow/"
+        height="476"
+        style={{ width: '100%', border: 'none' }}
+  ></iframe>
+</TabItem>
+<TabItem value="o2" label="Campus food pantries">
+<iframe
+title="During a typical week at UCSB, how frequently do you get your food from Campus Food Pantries"
+aria-label="Grouped column chart"
+src="https://datawrapper.dwcdn.net/BCVtf/"
+height="400"
+style={{ width: '100%', border: 'none' }}
+></iframe>
+</TabItem>
+</Tabs>
+
 
 In terms of food habits, most of our respondents agreed to buying and cooking their own food. Approximately 73% said they buy their food from grocery stores often or very often and approximately 70% said they never eat in the dining halls, which makes sense since most of our students are upperclassmen and not on a meal plan.
 
