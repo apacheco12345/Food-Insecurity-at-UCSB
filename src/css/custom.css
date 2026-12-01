@@ -332,3 +332,240 @@
 .theme-doc-markdown .paper-chart-caption {
   color: #cbd5e1;
 }
+
+
+/* =====================================
+   UCSB WHITE PAPER - COMBINED FIXES
+   ===================================== */
+
+/* 1. TOP NAVIGATION BAR */
+
+.navbar {
+  background: #172431 !important;
+  border-bottom: 1px solid #344b60 !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+.navbar__title,
+.navbar__brand {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+.navbar__link {
+  color: #dcebf4 !important;
+  font-weight: 600;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: #7bd6df !important;
+}
+
+.navbar__toggle {
+  color: #ffffff !important;
+}
+
+.navbar [class*="colorModeToggle"] button {
+  color: #ffffff !important;
+}
+
+.dropdown__menu {
+  background: #233545 !important;
+  border: 1px solid #395267;
+}
+
+.dropdown__link {
+  color: #edf2f7 !important;
+}
+
+.dropdown__link:hover {
+  background: #344f63 !important;
+  color: #ffffff !important;
+}
+
+/* 2. AUTHOR CARDS */
+
+.byline {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px !important;
+  margin: 24px 0 36px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.byline .author-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  background: #233545;
+  border: 1px solid #395267;
+  border-radius: 12px;
+  color: #ffffff;
+}
+
+.byline .author-card strong {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.byline .author-card span {
+  color: #c4d7e3;
+  font-size: .88rem;
+}
+
+/* 3. DATAWRAPPER CHART CONTAINERS */
+
+.tabs-container {
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+  margin: 24px 0 !important;
+  overflow: hidden;
+  box-shadow: none !important;
+}
+
+/* 4. MAKE CHART TABS VISIBLE */
+
+.tabs-container .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px !important;
+  margin: 0 0 12px !important;
+  background: #203444 !important;
+  border: none !important;
+  border-radius: 10px;
+}
+
+.tabs-container .tabs__item {
+  color: #ffffff !important;
+  background: #344f63 !important;
+  border: 1px solid #527185 !important;
+  border-radius: 8px !important;
+  padding: 10px 14px !important;
+  font-weight: 600;
+  opacity: 1 !important;
+}
+
+.tabs-container .tabs__item--active,
+.tabs-container .tabs__item[aria-selected="true"] {
+  color: #ffffff !important;
+  background: #007e78 !important;
+  border-color: #007e78 !important;
+  box-shadow: none !important;
+}
+
+.tabs-container .tabs__item:hover {
+  background: #466a7d !important;
+}
+
+.tabs-container .tabs__item--active:hover {
+  background: #006b65 !important;
+}
+
+/* 5. CLEAN CHART EDGES */
+
+iframe[src*="datawrapper.dwcdn.net"] {
+  display: block;
+  width: 100% !important;
+  max-width: 100%;
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  color-scheme: light;
+}
+
+/* 6. TIMELINE LAYOUT */
+
+.timeline {
+  display: grid !important;
+  gap: 20px !important;
+  margin: 30px 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.timeline-item {
+  display: grid !important;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  position: relative;
+}
+
+.timeline-dot {
+  display: flex !important;
+  position: static !important;
+  align-items: center;
+  justify-content: center;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  background: #007e78;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.timeline-card {
+  background: #233545 !important;
+  border: 1px solid #395267 !important;
+  border-radius: 12px;
+  padding: 22px !important;
+  color: #f0f5f8 !important;
+}
+
+.timeline-head {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.timeline-head strong {
+  color: #ffffff !important;
+  font-size: 1.15rem;
+}
+
+.timeline-head span {
+  color: #b8d7e5 !important;
+}
+
+.timeline-card li {
+  color: #f0f5f8 !important;
+  margin-bottom: 8px;
+}
+
+/* 7. MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+  .byline {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs-container {
+    padding: 6px !important;
+  }
+
+  .tabs-container .tabs__item {
+    padding: 9px 11px !important;
+    font-size: .85rem;
+  }
+
+  .timeline-card {
+    padding: 16px !important;
+  }
+
+  .timeline-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
