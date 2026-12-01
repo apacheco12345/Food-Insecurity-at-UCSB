@@ -3,7 +3,7 @@
 const config = {
   title: 'Food Insecurity at UCSB',
   tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/anh-nguyen-kcA-c3f_3FE-unsplash.jpg',
+  favicon: 'img/new-logo.png',
 
   future: {},
 
@@ -41,7 +41,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/anh-nguyen-kcA-c3f_3FE-unsplash.jpg',
+      image: 'img/new-logo.png',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
