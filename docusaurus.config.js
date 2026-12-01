@@ -50,7 +50,7 @@ const config = {
         title: 'Food Insecurity at UCSB',
         logo: {
           alt: 'Series mark',
-          src: 'img/anh-nguyen-kcA-c3f_3FE-unsplash.jpg',
+          src: 'img/new-logo.png',
         },
         items: [
           {
