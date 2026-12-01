@@ -569,3 +569,41 @@ iframe[src*="datawrapper.dwcdn.net"] {
     align-items: flex-start;
   }
 }
+
+
+/* Remove the oversized white containers */
+.standalone-chart {
+  padding: 0 !important;
+  margin: 24px 0 !important;
+  background: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: none !important;
+}
+
+/* Remove iframe outlines */
+.standalone-chart iframe {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Chart 1: Food assistance barriers */
+#datawrapper-chart-tUMac {
+  height: 265px !important;
+}
+
+/* Chart 2: Proposed solutions */
+#datawrapper-chart-KWgU9 {
+  height: 415px !important;
+}
+
+/* Avoid unnecessary extra spacing */
+.standalone-chart + p {
+  margin-top: 20px;
+}
