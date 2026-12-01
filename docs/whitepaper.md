@@ -11,12 +11,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Food Insecurity at UCSB: Closing the Gap Between Awareness and Use
 
+
 <div className="byline">
-<span>**Megan Kennedy**<br/>UC Santa Barbara</span>
-<span>**Kiera Anne Vocal**<br/>UC Santa Barbara</span>
-<span>**Adrian Pacheco**<br/>UC Santa Barbara</span>
-<span>**Jericho Sabangan**<br/>UC Santa Barbara</span>
+  <span><strong>Megan Kennedy</strong><br />UC Santa Barbara</span>
+  <span><strong>Kiera Anne Vocal</strong><br />UC Santa Barbara</span>
+  <span><strong>Adrian Pacheco</strong><br />UC Santa Barbara</span>
+  <span><strong>Jericho Sabangan</strong><br />UC Santa Barbara</span>
 </div>
+
 
 
 <figure className="paper-figure">
