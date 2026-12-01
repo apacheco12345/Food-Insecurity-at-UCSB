@@ -18,10 +18,19 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <span>**Jericho Sabangan**<br/>UC Santa Barbara</span>
 </div>
 
-<figure className="paper-figure paper-figure--hero">
-  <img src={useBaseUrl('/img/ucsb-arbor.jpg')} alt="Students passing through the Arbor walkway at UCSB" loading="lazy" />
-  <figcaption><strong>Figure A.</strong> The Arbor walkway at UC Santa Barbara. Photo credit: UC Santa Barbara (use an authorized image).</figcaption>
+
+<figure className="paper-figure">
+  <img
+    src="/Food-Insecurity-at-UCSB/img/ucsb-campus.jpg"
+    alt="Students walking and biking through a UCSB campus plaza"
+  />
+  <figcaption>
+    <strong>Figure A.</strong> A campus plaza at
+    UC Santa Barbara. Source: UCSB Conference
+    & Hospitality Services.
+  </figcaption>
 </figure>
+
 
 ## 1. Introduction {#introduction}
 
@@ -35,9 +44,17 @@ The goal of this project is to find solutions to help advertise these resources 
 
 From these results, it was determined that the best solution would be to increase pop-up events on and off campus which could include tabling with free food handouts, farmer's market style events, and more. The goal is that with the implementation of more pop up events, there will be higher rates of users and lower rates of food insecurity.
 
+
 <figure className="paper-figure">
-  <img src={useBaseUrl('/img/ucsb-food-bank-produce.jpg')} alt="Fresh produce arranged at the UCSB Associated Students Food Bank" loading="lazy" />
-  <figcaption><strong>Figure B.</strong> Fresh produce available through the Associated Students Food Bank. Photo credit: UCSB Associated Students Food Bank (use an authorized image).</figcaption>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/ucsb-food-bank.jpg"
+    alt="Fresh fruits and vegetables at the UCSB A.S. Food Bank"
+  />
+  <figcaption>
+    <strong>Figure B.</strong> Fresh produce available
+    through the UCSB Associated Students Food Bank.
+    Source: Wellbeing @ UCSB, UC Santa Barbara.
+  </figcaption>
 </figure>
 
 ## 2. The Problem: Food Insecurity at UCSB {#the-problem}
@@ -79,10 +96,21 @@ Since the implementation of the A.S. Campus food bank at UCSB in 2011, rates of 
 
 In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank at the time, mentions increasing funding and expanding their resources to groups who aren't on campus through a mobile food pantry that goes to Isla Vista and other parts of campus [[10]](#ref-10). We thought this was a realistic and feasible idea that could increase the number of students using the Food Bank. Since her plan was about extending outreach, we took parts of it and worked them into our own proposed solution.
 
+
 <figure className="paper-figure">
-  <img src={useBaseUrl('/img/ucsb-food-bank-pantry.jpg')} alt="Student volunteer beside produce at the UCSB Food Bank" loading="lazy" />
-  <figcaption><strong>Figure C.</strong> A view of food distribution resources at the UCSB Associated Students Food Bank. Photo credit: UCSB Associated Students Food Bank (use an authorized image).</figcaption>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/ucsb-food-bank-history.jpg"
+    alt="Two people standing beside donated canned food at UCSB"
+    loading="lazy"
+  />
+  <figcaption>
+    <strong>Figure C.</strong> An early look at UCSB's
+    Associated Students Food Bank initiative in 2011.
+    Source: UCSB News, "UCSB's Associated Students
+    to Launch Campus's First Food Bank."
+  </figcaption>
 </figure>
+
 
 ## 3. Our Study {#our-study}
 
@@ -225,10 +253,23 @@ Another limitation is that our proposed solution has not been fully tested yet. 
 
 Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 6]. Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
+
 <figure className="paper-figure">
-  <img src={useBaseUrl('/img/ucsb-food-outreach.jpg')} alt="A campus food distribution and outreach table" loading="lazy" />
-  <figcaption><strong>Figure D.</strong> Example of UCSB Food Bank outreach and produce distribution; the proposed expanded pop-up program has not yet been implemented. Photo credit: UCSB Associated Students Food Bank (use an authorized image).</figcaption>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/ucsb-campus-outreach.jpg"
+    alt="Students interacting at tables during a UCSB campus event"
+    loading="lazy"
+  />
+  <figcaption>
+    <strong>Figure D.</strong> Students interacting
+    at an organized UCSB campus event.
+    This illustrates the type of outreach setting
+    proposed in our solution.
+    Source: The Daily Nexus,
+    "A Little 'Taste of UCSB'."
+  </figcaption>
 </figure>
+
 
 ### 4.1 Pop-up Events {#pop-up-events}
 
@@ -238,10 +279,24 @@ Our approach would be to establish regular tabling events near the Arbor and oth
 
 Furthermore, representatives from the Basic Needs Office could attend these events to answer questions and explain how students can qualify for and apply for CalFresh. This helps students who aren't sure if they qualify, since the CalFresh rules for college students are confusing and staff can explain them on the spot and promote the online pre-screen form that Basic Needs has. It can also help students who might feel embarrassed about needing help, since grabbing a snack at a busy table is less intimidating than walking into an office. Overall, these events allow students to receive food assistance and information in convenient locations rather than having to independently search for each resource.
 
+
 <figure className="paper-figure">
-  <img src={useBaseUrl('/img/isla-vista-farmers-market.jpg')} alt="Produce vendors at the Isla Vista Community Farmers Market" loading="lazy" />
-  <figcaption><strong>Figure E.</strong> An example of an Isla Vista community farmers market; it is not a photograph of the proposed UCSB event. Photo credit: Isla Vista Community Farmers Market (use an authorized image).</figcaption>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/isla-vista-farmers-market.jpg"
+    alt="Fresh fruit and produce at a farmers market stand in Isla Vista"
+    loading="lazy"
+  />
+  <figcaption>
+    <strong>Figure E.</strong> Fresh produce at a
+    farmers market stand advertised for the
+    Isla Vista Community Center.
+    This illustrates the type of market-style event
+    proposed in our solution.
+    Source: Instagram (original account and photographer
+    credit to be confirmed).
+  </figcaption>
 </figure>
+
 
 ### 4.2 Farmers Market-Style Events in Isla Vista {#farmers-market-events}
 
@@ -251,10 +306,20 @@ UCSB can collaborate with local vendors and the Goleta Farmers Market at Camino 
 
 UCSB could invite vendors to organize monthly farmers market-style events in Isla Vista. These events could also include an informational table where students can learn how to use EBT and access Market Match. This would provide students with more opportunities to access fresh produce while introducing them to food assistance programs that they may not be familiar with.
 
+
 <figure className="paper-figure">
-  <img src={useBaseUrl('/img/teaching-kitchen.jpg')} alt="Students learning to prepare food in a teaching kitchen" loading="lazy" />
-  <figcaption><strong>Figure F.</strong> Illustrative teaching-kitchen activity. Use a properly licensed image and credit its original photographer; this is not a photograph of a proposed UCSB event.</figcaption>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/teaching-kitchen.jpg"
+    alt="Students preparing meals in a teaching kitchen"
+  />
+  <figcaption>
+    <strong>Figure F.</strong> Students participating in a
+    teaching kitchen activity. Source: UC Agriculture
+    and Natural Resources, "Teaching Kitchen Course
+    Helps Improve College Students' Food Security."
+  </figcaption>
 </figure>
+
 
 ### 4.3 Cooking Demonstrations {#cooking-demonstrations}
 
