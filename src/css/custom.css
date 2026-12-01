@@ -291,3 +291,44 @@
     align-items: flex-start;
   }
 }
+
+.theme-doc-markdown iframe[src*="datawrapper"] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  background: #ffffff !important;
+  border: 1px solid #dce7eb !important;
+  border-radius: 10px;
+  color-scheme: light;
+}
+
+/* White background around chart tabs */
+.theme-doc-markdown .tabs-container {
+  background: #ffffff !important;
+  border: 1px solid #dce7eb;
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+/* Tab colors */
+.theme-doc-markdown .tabs {
+  background: #ffffff !important;
+  border-bottom: 1px solid #dce7eb;
+}
+
+.theme-doc-markdown .tabs__item {
+  color: #334155 !important;
+}
+
+.theme-doc-markdown .tabs__item--active {
+  color: #007f78 !important;
+  border-bottom-color: #009e8f !important;
+  font-weight: 700;
+}
+
+/* Keep chart captions readable */
+[data-theme='dark']
+.theme-doc-markdown .paper-chart-caption {
+  color: #cbd5e1;
+}
