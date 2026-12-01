@@ -1,275 +1,147 @@
-/**
- * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
- * with the Docusaurus presets. I've added the paper variables to give you more control over the
- * look of your document. Experiment with the different variables to see what happens.
- */
-
-/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
-
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
-
-/* You can play around with the color scheme and fonts in this section of the document */
 
 :root {
-  --paper-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-  --paper-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
-  --paper-ink: #1c1e21;
-  --paper-muted: #606770;
-  --paper-rule: #e3e3e3;
-  --paper-inset: #f5f6f7;
-  --paper-accent: var(--ifm-color-primary);
- 
-  --ifm-color-primary: #2563eb;
-  --ifm-color-primary-dark: #1554e0;
-  --ifm-color-primary-darker: #1350d4;
-  --ifm-color-primary-darkest: #1042ae;
-  --ifm-color-primary-light: #3e75ed;
-  --ifm-color-primary-lighter: #4a7eee;
-  --ifm-color-primary-lightest: #7098f2;
- 
-  --ifm-font-family-base: var(--paper-serif);
-  --ifm-heading-font-family: var(--paper-serif);
-  --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
- 
-  --ifm-font-color-base: var(--paper-ink);
-  --ifm-background-color: #ffffff;
-  --ifm-navbar-background-color: #ffffff;
-  --ifm-footer-background-color: #1c1e21;
- 
-/** 
-  * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
-  * The rem ("root em") values are multipliers. Here's how to interpret them: the font size for heading 1 is twice as large as the
-  * base font. 
-  */
- 
-  --ifm-line-height-base: 1.75;
-  --ifm-font-size-base: 17px;
-  --ifm-h1-font-size: 2rem;
-  --ifm-h2-font-size: 1.5rem;
-  --ifm-h3-font-size: 1.2rem;
-  --ifm-heading-font-weight: 600;
-  --ifm-heading-line-height: 1.3;
+  --ifm-color-primary: #14588b;
+  --ifm-color-primary-dark: #104f80;
+  --ifm-color-primary-darker: #0b4774;
+  --ifm-color-primary-darkest: #07365b;
+  --ifm-color-primary-light: #2875a8;
+  --ifm-color-primary-lighter: #3a83b1;
+  --ifm-color-primary-lightest: #e7f3f8;
+  --ifm-font-family-base: 'Segoe UI', Arial, system-ui, sans-serif;
+  --ifm-heading-font-family: 'Segoe UI', Arial, system-ui, sans-serif;
+  --ifm-background-color: #fafbf9;
+  --ifm-font-color-base: #263741;
+  --ifm-navbar-background-color: #fff;
 }
- 
-/* Docusaurus allows you to automatically switch to dark mode, so all the nerds can read in their preferred color scheme. This sets the colors for all these elements. */
- 
 [data-theme='dark'] {
-  --paper-ink: #e3e3e3;
-  --paper-muted: #a8abb0;
-  --paper-rule: #3a3b3d;
-  --paper-inset: #2a2b2d;
-  --ifm-color-primary: #60a5fa;
-  --ifm-color-primary-dark: #3e92f9;
-  --ifm-color-primary-darker: #2e89f8;
-  --ifm-color-primary-darkest: #076deb;
-  --ifm-color-primary-light: #82b8fb;
-  --ifm-color-primary-lighter: #92c1fc;
-  --ifm-color-primary-lightest: #c5defd;
-  --ifm-background-color: #1b1b1d;
-  --ifm-navbar-background-color: #1b1b1d;
-  --ifm-footer-background-color: #242526;
-  --ifm-font-color-base: var(--paper-ink);
+  --ifm-color-primary: #92cce6;
+  --ifm-color-primary-dark: #6eb5d6;
+  --ifm-font-color-base: #e8eef3;
+  --ifm-background-color: #101c26;
 }
 
-/* Formatting rules for the byline */
-
-.byline {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2.5rem;
-  font-family: var(--paper-sans);
-  font-size: 0.92rem;
-  line-height: 1.4;
+/* Comfortable article length and typography */
+.theme-doc-markdown.markdown {
+  max-width: 930px;
+  margin: 0 auto;
+  font-size: clamp(1rem, 1.05vw, 1.10rem);
+  line-height: 1.78;
+  letter-spacing: .003em;
 }
-
-/* Sets the fonts for the navbar and footer titles as the defaut san serif font */
-
-.navbar__title,
-.footer__title {
-  font-family: var(--paper-sans);
+.theme-doc-markdown.markdown > h1:first-of-type {
+  font-size: clamp(2.15rem, 4vw, 3.35rem);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  font-weight: 750;
+  color: #143d56;
+  border-bottom: 4px solid #d3a64c;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1rem;
 }
-
-/* Gets rid of the silly icons with the admonitions. If you'd like them to come back, just delete it. */
-
-.theme-admonition [class*='admonitionIcon'] {
-  display: none;
-}
-
-/* Makes the content fill its container, which is set by the article rule below */
-
-.markdown {
-  max-width: 100%;
-}
-
-/* Draws a rule and adds space above each new section heading */
-
-.markdown h2 {
-  margin-top: 2.75rem;
-  padding-top: 0.25rem;
-  border-top: 1px solid var(--paper-rule);
-}
-
-/* Establishes the formatting for the footnotes. */
-
-.footnotes {
+.theme-doc-markdown.markdown h2 {
+  font-size: clamp(1.55rem, 2.1vw, 2.15rem);
+  line-height: 1.25;
+  letter-spacing: -.027em;
+  border-top: 1px solid #dce7e8;
+  padding-top: 1.65rem;
   margin-top: 3rem;
-  padding-top: 1rem;
-  font-family: var(--paper-sans);
-  font-size: 0.85rem;
-  color: var(--paper-muted);
+  margin-bottom: 1.15rem;
+  color: #195a76;
 }
-
-/* Makes the TOC a little more elegant by including a hover effect */
-
-.theme-doc-sidebar-menu .menu__link:hover {
-  background: var(--paper-inset);
-  color: var(--paper-ink);
+.theme-doc-markdown.markdown h3 {
+  color: #27677a;
+  font-size: clamp(1.18rem, 1.45vw, 1.48rem);
+  margin-top: 2.1rem;
+  margin-bottom: .9rem;
 }
-
-/* Reformats the title from the Docusaurus defaults to de-emphasize its importance */
-
-.sidebar-paper-title > .menu__link {
-  background: transparent;
-  font-family: var(--paper-serif);
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--paper-ink);
-  white-space: normal;
-  line-height: 1.35;
-  padding-bottom: 0.6rem;
-  margin-bottom: 0.4rem;
-  border-bottom: 1px solid var(--paper-rule);
+.theme-doc-markdown.markdown > p:not(.paper-chart-caption) {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.86;
+  font-size: 1.075em;
+  margin: 0 0 1.4rem;
 }
+.theme-doc-markdown.markdown a { text-underline-offset: .18em; }
+.theme-doc-markdown.markdown a:hover { text-decoration-thickness: 2px; }
+.theme-doc-markdown.markdown ul,
+.theme-doc-markdown.markdown ol { padding-left: 1.55rem; }
+.theme-doc-markdown.markdown li { margin-bottom: .45rem; }
 
-.sidebar-sublink .menu__link {
-  font-size: 0.8rem; 
-  padding-left:1.5rem;
-  opacity: 0.85;
-}
-/* Allows you to print the document as a nice PDF */
-
-@media print {
-  .navbar,
-  .theme-doc-sidebar-container,
-  .theme-doc-toc-desktop,
-  .theme-doc-footer,
-  .pagination-nav,
-  .footer,
-  .theme-doc-breadcrumbs,
-  .theme-back-to-top-button {
-    display: none;
-  }
-
-  /* Some stylistic fixes that override the Docusaurus defaults. */
-
-  .main-wrapper,
-  article {
-    max-width: 100%;
-  }
-
-  .markdown {
-    max-width: 100%;
-    font-size: 12pt;
-  }
-
-  a {
-    color: inherit;
-  }
-
-  };
-
-/* Timeline for the How it would work section. The empty rule below absorbs the stray semicolon above. */
-.timeline-guard {}
-
-.timeline {
-  position: relative;
-  margin: 1.5rem 0;
-  padding-left: 2.75rem;
-}
-
-.timeline::before {
-  content: '';
-  position: absolute;
-  left: 0.95rem;
-  top: 0.75rem;
-  bottom: 0.75rem;
-  width: 2px;
-  background: var(--ifm-color-emphasis-300);
-}
-
-.timeline-item {
-  position: relative;
-  margin-bottom: 1.25rem;
-}
-
-.timeline-item:last-child {
-  margin-bottom: 0;
-}
-
-.timeline-dot {
-  position: absolute;
-  left: -2.75rem;
-  top: 0.75rem;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  background: #E1F5EE;
-  border: 2px solid #0F6E56;
-  color: #085041;
-  font-size: 0.85rem;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.timeline-item--review .timeline-dot {
-  background: #FAECE7;
-  border-color: #993C1D;
-  color: #712B13;
-}
-
-.timeline-card {
-  background: var(--ifm-background-surface-color);
-  border: 1px solid var(--ifm-color-emphasis-200);
-  border-radius: 12px;
-  padding: 0.9rem 1.15rem;
-}
-
-.timeline-head {
+/* Author group: elegant compact byline */
+.theme-doc-markdown .byline {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.6rem;
-  margin-bottom: 0.4rem;
+  gap: .75rem 1.6rem;
+  background: linear-gradient(110deg, #eef5f5, #f7f8f2);
+  border-left: 4px solid #bd9c55;
+  border-radius: 0 12px 12px 0;
+  padding: 1rem 1.3rem;
+  margin: 1.2rem 0 2rem;
+  font: 500 .9rem/1.6 'Segoe UI', Arial, sans-serif;
+}
+.theme-doc-markdown .byline > span { min-width: 160px; }
+
+/* Figures: portrait or landscape photos crop gracefully */
+.theme-doc-markdown .paper-figure {
+  padding: 0;
+  margin: 2rem 0 2.5rem;
+  overflow: hidden;
+  border: 1px solid #dce5e7;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(19, 42, 53, .07);
+}
+.theme-doc-markdown .paper-figure img {
+  display: block;
+  width: 100%;
+  height: clamp(230px, 32vw, 390px);
+  object-fit: cover;
+  object-position: center;
+}
+.theme-doc-markdown .paper-figure--hero img { height: clamp(260px, 38vw, 440px); }
+.theme-doc-markdown .paper-figure figcaption {
+  padding: .75rem 1.15rem .95rem;
+  color: #556a72;
+  font: 400 .85rem/1.55 'Segoe UI', Arial, sans-serif;
+  border-top: 1px solid #e9eef0;
+}
+.theme-doc-markdown .paper-chart-caption {
+  margin: .3rem 0 2.25rem;
+  font: 400 .82rem/1.55 'Segoe UI', Arial, sans-serif;
+  color: #61747b;
+  border-left: 3px solid #bc9e61;
+  padding: .35rem .7rem;
 }
 
-.timeline-head strong {
-  font-size: 1.05rem;
-}
+/* Tables, tabbed data plots and callouts */
+.theme-doc-markdown.markdown table { display: table; width: 100%; border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; }
+.theme-doc-markdown.markdown th { background: #e8f2f4; color: #204f63; }
+.theme-doc-markdown.markdown td, .theme-doc-markdown.markdown th { padding: .8rem 1rem; }
+.theme-doc-markdown .tabs-container { padding: 1rem; background: #fff; border: 1px solid #dae5e9; border-radius: 14px; margin: 1.5rem 0; box-shadow: 0 5px 18px rgba(20, 50, 60, .04); }
+.theme-doc-markdown iframe { max-width: 100%; border-radius: 7px; }
+.theme-doc-markdown .alert { border-radius: 12px; border-left-width: 5px; box-shadow: 0 4px 18px rgba(0,0,0,.025); }
+.theme-doc-markdown .timeline { margin-block: 2rem; }
+.theme-doc-markdown .timeline-card { transition: box-shadow .2s ease, transform .2s ease; }
+.theme-doc-markdown .timeline-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.07); transform: translateY(-2px); }
 
-.timeline-head span {
-  font-size: 0.85rem;
-  color: var(--ifm-color-emphasis-700);
-}
+/* Dark-mode contrast for new elements */
+[data-theme='dark'] .theme-doc-markdown.markdown > h1:first-of-type { color: #c3e5f4; }
+[data-theme='dark'] .theme-doc-markdown.markdown h2,
+[data-theme='dark'] .theme-doc-markdown.markdown h3 { color: #9ed8e6; }
+[data-theme='dark'] .theme-doc-markdown .byline { background: #1e3641; }
+[data-theme='dark'] .theme-doc-markdown .paper-figure,
+[data-theme='dark'] .theme-doc-markdown .tabs-container { background: #192c35; border-color: #37505a; }
+[data-theme='dark'] .theme-doc-markdown .paper-figure figcaption,
+[data-theme='dark'] .theme-doc-markdown .paper-chart-caption { color: #b4c9d1; }
+[data-theme='dark'] .theme-doc-markdown.markdown th { background: #244452; color: #d7edf4; }
 
-.timeline-card ul {
-  margin: 0;
-  padding-left: 1.1rem;
+@media (max-width: 768px) {
+  .theme-doc-markdown.markdown { font-size: 1rem; }
+  .theme-doc-markdown .byline { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .theme-doc-markdown.markdown td, .theme-doc-markdown.markdown th { padding: .55rem; }
+  .theme-doc-markdown .tabs-container { padding: .45rem; }
 }
-
-.timeline-card li {
-  margin: 0.15rem 0;
-}
-
-[data-theme='dark'] .timeline-dot {
-  background: #085041;
-  border-color: #5DCAA5;
-  color: #E1F5EE;
-}
-
-[data-theme='dark'] .timeline-item--review .timeline-dot {
-  background: #712B13;
-  border-color: #F0997B;
-  color: #FAECE7;
+@media (max-width: 430px) {
+  .theme-doc-markdown .byline { grid-template-columns: 1fr; }
+  .theme-doc-markdown .paper-figure { border-radius: 10px; }
+  .theme-doc-markdown .paper-figure img { height: 225px; }
 }
