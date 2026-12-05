@@ -305,18 +305,16 @@ Furthermore, representatives from the Basic Needs Office could attend these even
 
 <figure className="paper-figure">
   <img
-    src="/Food-Insecurity-at-UCSB/img/isla-vista-farmers-market.jpg"
-    alt="Fresh fruit and produce at a farmers market stand in Isla Vista"
+    src="CSULA-FarmersMarket.jpeg"
+    alt="Fresh fruit and produce at a farmers market stand in CSULA"
     loading="lazy"
   />
   <figcaption>
     <strong>Figure E.</strong> Fresh produce at a
-    farmers market stand advertised for the
-    Isla Vista Community Center.
+    farmers market stand advertised at California State University at Los Angeles .
     This illustrates the type of market-style event
     proposed in our solution.
-    Source: Instagram (original account and photographer
-    credit to be confirmed).
+    Source: "CSULA's University Times, "Harvesting community at the local farmers market" " .
   </figcaption>
 </figure>
 
