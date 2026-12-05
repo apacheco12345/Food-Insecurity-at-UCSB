@@ -305,7 +305,7 @@ Furthermore, representatives from the Basic Needs Office could attend these even
 
 <figure className="paper-figure">
   <img
-    src="CSULA-FarmersMarket.jpeg"
+    src="/Food-Insecurity-at-UCSB/img/CSULA-FarmersMarket.jpeg"
     alt="Fresh fruit and produce at a farmers market stand in CSULA"
     loading="lazy"
   />
