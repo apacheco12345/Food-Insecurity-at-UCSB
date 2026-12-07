@@ -549,3 +549,85 @@ iframe[src*="datawrapper.dwcdn.net"] {
   }
 }
 
+/* ===== UCSB WHITE PAPER: READABILITY PATCH =====
+   Add at the very end of src/css/custom.css.
+   Only adjusts callouts and sidebar contrast; content and charts unchanged.
+*/
+
+/* Sidebar: readable section titles and subsection links in both themes */
+.theme-doc-sidebar-container,
+.theme-doc-sidebar-menu {
+  background-color: #ffffff !important;
+}
+.theme-doc-sidebar-container .menu__link,
+.theme-doc-sidebar-container .menu__link:not(.menu__link--active),
+.theme-doc-sidebar-container .menu__list-item-collapsible .menu__link,
+.theme-doc-sidebar-container .menu__caret,
+.theme-doc-sidebar-container .menu__list-item-collapsible .menu__link--sublist {
+  color: #203024 !important;
+  opacity: 1 !important;
+}
+.theme-doc-sidebar-container .menu__link:hover,
+.theme-doc-sidebar-container .menu__link--active,
+.theme-doc-sidebar-container .menu__list-item-collapsible:hover > .menu__link {
+  color: #15281b !important;
+  background-color: #e7efcf !important;
+}
+.theme-doc-sidebar-container .menu__link--active {
+  font-weight: 700 !important;
+}
+
+/* Docusaurus admonition boxes, including the home-page Key Takeaways,
+   Not Enough Information, and Stigma cards: dark text on LIGHT cards. */
+.alert,
+.theme-admonition,
+[data-theme='dark'] .alert,
+[data-theme='dark'] .theme-admonition {
+  background-color: #edf4e5 !important;
+  border: 1px solid #b5ca9e !important;
+  border-left: 5px solid #63843e !important;
+  color: #17251b !important;
+  box-shadow: 0 4px 14px rgba(23, 37, 27, 0.07) !important;
+}
+.alert *,
+.theme-admonition *,
+[data-theme='dark'] .alert *,
+[data-theme='dark'] .theme-admonition * {
+  color: #17251b !important;
+  opacity: 1 !important;
+}
+.alert a,
+.theme-admonition a,
+[data-theme='dark'] .alert a,
+[data-theme='dark'] .theme-admonition a {
+  color: #195e53 !important;
+  text-decoration: underline !important;
+}
+.alert .admonitionHeading,
+.theme-admonition .admonitionHeading,
+.alert [class*='admonitionHeading'],
+.theme-admonition [class*='admonitionHeading'] {
+  color: #17251b !important;
+  font-weight: 700 !important;
+}
+
+/* Preserve legible text and spacing for the opening section cards */
+.byline, .byline *, .byline .author-card, .byline .author-card * {
+  color: #17251b !important;
+}
+.byline .author-card {
+  background: #f0f5e7 !important;
+  border: 1px solid #d1debd !important;
+}
+
+/* Make regular inline links distinguishable from surrounding prose */
+.theme-doc-markdown.markdown a:not(.menu__link),
+[data-theme='dark'] .theme-doc-markdown.markdown a:not(.menu__link) {
+  color: #17685e !important;
+}
+
+@media (max-width: 650px) {
+  .alert, .theme-admonition {
+    padding: 14px !important;
+  }
+}
