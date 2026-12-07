@@ -126,7 +126,7 @@ The full survey methodology and limitations appears in Appendix’s sections A. 
 
 ### 3.1 Results {#results}
 
-From these responses, we found the following results:
+From these responses, we found the following results: (Select a tab below to view the survey results for each food source)
 <Tabs>
   <TabItem value="o1" label="Campus dining halls" default>
     <iframe
