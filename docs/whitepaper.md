@@ -122,7 +122,7 @@ We conducted our own survey because most of the other research we found related 
 
 We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn't fully represent all of UCSB but still gave us some useful results.
 
-To analyze the responses, we pulled the responses from the Google Forms data into Google Sheets. Since we allowed multiple selection questions, we also used Google Sheets formulas to count and calculate the responses, then summarized the data using pivot tables. This lets us break down results by questions and cross-reference various data, such as comparing how often students who have indications of food insecurity used each resource. Then the information was cleaned and constructed into charts to display using Datawrapper.
+The full survey methodology and limitations appears in Appendix’s sections [A. Methodology and B. Limitations.] (#appendix)
 
 ### 3.1 Results {#results}
 
@@ -445,6 +445,22 @@ Moving forward, by making resources more visible, convenient, and approachable, 
 
 ## Appendix {#appendix}
 
+### A. Methodology {#methodology}
+
+To analyze the responses, we pulled the responses from the Google Forms data into Google Sheets. Since we allowed multiple selection questions, we also used Google Sheets formulas to count and calculate the responses, then summarized the data using pivot tables. This lets us break down results by questions and cross-reference various data, such as comparing how often students who have indications of food insecurity used each resource. Then the information was cleaned and constructed into charts to display using Datawrapper.
+
+
+### B. Limitations {#limitations}
+
+Although our survey did provide useful information, there were a few limitations to our research. Our survey had 37 responses, but the results still matched up with similar surveys done by other people. However, since we only received around 37 responses, our findings may not represent the experiences of every UCSB student. Since we didn't really distribute the survey into public spaces (for example: posting the surveys qr codes around the campus) we may have missed out on a more broader range of responses that are outside our social circles or those with different experiences. Most of our responses were from friends and students in organizations we were involved in which could have added a bias towards the survey and affected the variety of perspectives we received. 
+
+Another limitation is that our survey relied on students reporting their own experiences with food insecurity and campus resources. Some students may have not remembered their experiences or lied about it, or may have not felt comfortable to share about their situations. This could have affected how well our results reflect the different challenges students face when accessing food assistance.
+
+Another limitation is that our proposed solution has not been fully tested yet. So we cannot be certain how effective it would be to increase the use of food resources. Although our research and survey results suggest that pop-up events could make food resources more accessible we can't be certain how effective it would be until it is actually implemented. Some factors like scheduling, location, and student participation could affect their success. Testing these events and gathering feedback in the future would help us determine how well this solution can address the barriers students experience in food.
+
+
+
+## References {#references}
 <div>
 
 <a id="ref-1"></a>[1] University of California Office of the President, "Basic Needs Annual Report to the Regents of the University of California," Oakland, CA, USA, Mar. 2025. [Online]. Available: https://regents.universityofcalifornia.edu/regmeet/mar25/b3attach.pdf
