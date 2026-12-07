@@ -246,7 +246,7 @@ From the results we have gathered from our survey as well as the research we hav
 
 Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 4].
 
-<figure className="paper-figure">
+
   <div className="standalone-chart">
     <iframe
       title="Which Proposed Solutions Students Picked"
@@ -260,11 +260,7 @@ Our main recommended solution is to expand existing food resource outreach throu
       data-external="1"
     />
   </div>
-
-  <figcaption>
-    <strong>Figure 4.</strong> Which proposed solution students picked.
-  </figcaption>
-</figure>
+<p><small> Figure 4. Which proposed solution students picked. </small></p>
 
 Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
