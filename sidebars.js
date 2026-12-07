@@ -34,7 +34,7 @@ const sidebars = {
       type: 'category',
       label: '2. The Problem',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       items: [
         { type: 'link', label: '2.1 History of the Issue', href: `${PAPER}#history-of-the-issue`, className: 'sidebar-sublink' },
         { type: 'link', label: '2.2 Current State of the Research', href: `${PAPER}#current-state-of-the-research`, className: 'sidebar-sublink' },
@@ -46,7 +46,7 @@ const sidebars = {
       type: 'category',
       label: '3. Our Study',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       items: [
         { type: 'link', label: '3.1 Results', href: `${PAPER}#results`, className: 'sidebar-sublink' },
         { type: 'link', label: '3.2 Limitations', href: `${PAPER}#limitations`, className: 'sidebar-sublink' },
@@ -57,7 +57,7 @@ const sidebars = {
       type: 'category',
       label: '4. Our Solution',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       items: [
         { type: 'link', label: '4.1 Pop-up Events', href: `${PAPER}#pop-up-events`, className: 'sidebar-sublink' },
         { type: 'link', label: '4.2 Farmers Market-Style Events in Isla Vista', href: `${PAPER}#farmers-market-events`, className: 'sidebar-sublink' },
@@ -69,7 +69,7 @@ const sidebars = {
       type: 'category',
       label: '5. How It Would Work',
       collapsible: true,
-      collapsed: false,
+      collapsed: true,
       items: [
         { type: 'link', label: '5.1 Partners', href: `${PAPER}#partners`, className: 'sidebar-sublink' },
         { type: 'link', label: '5.2 Timeline', href: `${PAPER}#timeline`, className: 'sidebar-sublink' },
