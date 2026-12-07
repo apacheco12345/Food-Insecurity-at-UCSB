@@ -785,3 +785,67 @@ iframe[src*="datawrapper.dwcdn.net"] {
   }
 }
 
+/* Author section styling */
+.byline {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: 24px !important;
+
+  background-color: #f5f6fa !important;
+  border-left: 6px solid #367477 !important;
+  border-radius: 6px !important;
+
+  padding: 24px 28px !important;
+  margin: 32px 0 40px !important;
+
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Individual author sections */
+.byline > span,
+.byline .author-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  min-width: 0;
+}
+
+
+.byline .author-card strong,
+.byline > span strong {
+  font-family: 'Source Sans 3', sans-serif !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  color: #292d32 !important;
+}
+
+
+.byline .author-card span,
+.byline > span span {
+  font-family: 'Source Sans 3', sans-serif !important;
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+  color: #292d32 !important;
+}
+
+
+@media (max-width: 768px) {
+  .byline {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .byline {
+    grid-template-columns: 1fr !important;
+  }
+}
