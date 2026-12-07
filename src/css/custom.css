@@ -424,6 +424,25 @@ iframe[src*="datawrapper.dwcdn.net"] {
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
+.sidebar-sublink .menu__link {
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: #718071 !important;
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.75rem 0.3rem 0.85rem;
+  border-left: 2px solid #D8E3D2;
+  border-radius: 0 8px 8px 0;
+  line-height: 1.4;
+}
+
+.sidebar-sublink .menu__link:hover,
+.sidebar-sublink .menu__link--active {
+  color: #405C49 !important;
+  background-color: #EAF0E5 !important;
+  border-left-color: #58775B;
+  font-weight: 600;
+}
+
 .alert {
   border-radius: 12px;
   border-left-width: 5px;
