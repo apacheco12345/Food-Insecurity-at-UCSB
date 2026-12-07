@@ -217,7 +217,7 @@ style={{ width: '100%', border: 'none' }}
 <TabItem value="q2" label="Ate Less Due to Food Affordability">
 <iframe
 title="During the past 30 days have you eaten less because you weren't able to afford food?"
-aria-label="Bar chart"
+aria-label="Column Chart"
 src="https://datawrapper.dwcdn.net/5tKBE/"
 height="476"
 style={{ width: '100%', border: 'none' }}
