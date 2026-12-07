@@ -189,63 +189,12 @@ body,
 
 
 .byline {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  align-items: start !important;
-  gap: 18px !important;
-  width: 85% !important;
-  max-width: 1050px !important;
-  box-sizing: border-box;
-  margin: 24px auto 34px !important;
-  padding: 18px 22px !important;
-  background: #edeec9 !important;
-  border: 0 !important;
-  border-left: 5px solid #304A35 !important;
-  border-radius: 7px !important;
-  font-family: 'Source Sans 3', sans-serif !important;
-  line-height: 1.4 !important;
-}
-
-.byline > span,
-.byline .author-card {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  justify-content: flex-start !important;
-  gap: 5px !important;
-  min-width: 0;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  color: #292D32 !important;
-  line-height: 1.4 !important;
-}
-
-.byline .author-card strong,
-.byline > span strong {
-  display: block;
-  margin: 0 !important;
-  padding: 0 !important;
-  font-family: 'Source Sans 3', sans-serif !important;
-  font-size: 1rem !important;
-  font-weight: 700 !important;
-  line-height: 1.35 !important;
-  color: #292D32 !important;
-}
-
-.byline .author-card span,
-.byline > span span,
-.byline .author-notes,
-.byline .author-note {
-  display: block;
-  margin: 0 !important;
-  padding: 0 !important;
-  font-family: 'Source Sans 3', sans-serif !important;
-  font-size: 0.95rem !important;
-  font-weight: 400 !important;
-  line-height: 1.4 !important;
-  color: #292D32 !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  font-family: var(--paper-sans);
+  font-size: 0.92rem;
+  line-height: 1.4;
 }
 
 .paper-figure {
