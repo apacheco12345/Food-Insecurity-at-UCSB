@@ -218,18 +218,19 @@ When comparing awareness to students actually using them, all 12 of the particip
 
 In terms of barriers, we asked our respondents if there has been any reason they have avoided getting assistance or using the resources given to them. About 52% said that the timing or location difficulties made it harder to use food assistance. The second most common answer was being unsure about eligibility which accounted for about 43% of respondents.
 
-<div className="standalone-chart">
-  <iframe
-    title="What Prevents Students from Accessing Food Assistance"
-    aria-label="Stacked Bars"
-    id="datawrapper-chart-tUMac"
-    src="https://datawrapper.dwcdn.net/tUMac/1/"
-    scrolling="no"
-    frameBorder="0"
-    width="100%"
-    height="285"
-    data-external="1"
-  />
+<figure className="paper-figure">
+  <div className="standalone-chart">
+    <iframe
+      title="What Prevents Students from Accessing Food Assistance"
+      aria-label="Stacked Bars"
+      id="datawrapper-chart-tUMac"
+      src="https://datawrapper.dwcdn.net/tUMac/1/"
+      scrolling="no"
+      frameBorder="0"
+      width="100%"
+      height="285"
+      data-external="1"
+    />
 </div>
 <figcaption>
     <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs?
@@ -249,20 +250,22 @@ Another limitation is that our proposed solution has not been fully tested yet. 
 
 ## 4. Our Solution {#our-solution}
 
-<div className="standalone-chart">
-  <iframe
-    title="Which Proposed Solutions Students Picked"
-    aria-label="Grouped Bars"
-    id="datawrapper-chart-KWgU9"
-    src="https://datawrapper.dwcdn.net/KWgU9/2/"
-    scrolling="no"
-    frameBorder="0"
-    width="100%"
-    height="480"
-    data-external="1"
-  />
-</div>
-<figcaption>
+<figure className="paper-figure">
+  <div className="standalone-chart">
+    <iframe
+      title="Which Proposed Solutions Students Picked"
+      aria-label="Grouped Bars"
+      id="datawrapper-chart-KWgU9"
+      src="https://datawrapper.dwcdn.net/KWgU9/2/"
+      scrolling="no"
+      frameBorder="0"
+      width="100%"
+      height="480"
+      data-external="1"
+    />
+  </div>
+
+  <figcaption>
     <strong>Figure 4.</strong> Which proposed solution students picked.
   </figcaption>
 </figure>
