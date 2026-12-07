@@ -122,7 +122,7 @@ We conducted our own survey because most of the other research we found related 
 
 We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn't fully represent all of UCSB but still gave us some useful results.
 
-The full survey methodology and limitations appears in Appendix’s sections [A. Methodology and B. Limitations.] (#appendix)
+The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations.
 
 ### 3.1 Results {#results}
 
