@@ -33,7 +33,6 @@ const sidebars = {
     {
       type: 'category',
       label: '2. The Problem',
-      href: `${PAPER}#the-problem`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -46,7 +45,6 @@ const sidebars = {
     {
       type: 'category',
       label: '3. Our Study',
-      href: `${PAPER}#our-study`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -58,7 +56,6 @@ const sidebars = {
     {
       type: 'category',
       label: '4. Our Solution',
-      href: `${PAPER}#our-solution`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -71,7 +68,6 @@ const sidebars = {
     {
       type: 'category',
       label: '5. How It Would Work',
-      href: `${PAPER}#how-it-would-work`,
       collapsible: true,
       collapsed: true,
       items: [
