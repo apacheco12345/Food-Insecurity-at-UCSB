@@ -244,6 +244,8 @@ From the results we have gathered from our survey as well as the research we hav
 
 ## 4. Our Solution {#our-solution}
 
+Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 4].
+
 <figure className="paper-figure">
   <div className="standalone-chart">
     <iframe
@@ -264,7 +266,7 @@ From the results we have gathered from our survey as well as the research we hav
   </figcaption>
 </figure>
 
-Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 4]. Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
+Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
 ### 4.1 Pop-up Events {#pop-up-events}
 
@@ -293,6 +295,8 @@ Furthermore, representatives from the Basic Needs Office could attend these even
 
 ### 4.2 Farmers Market-Style Events in Isla Vista {#farmers-market-events}
 
+In addition to campus tabling, farmers market-style events could be introduced to improve food accessibility for students living in Isla Vista. Since a large portion of UCSB's undergraduate population lives in Isla Vista, also holding events within the community could make free food resources available to students who face any time and location barriers.
+
 <figure className="paper-figure">
   <img
     src="/Food-Insecurity-at-UCSB/img/CSULA-FarmersMarket.jpeg"
@@ -307,9 +311,6 @@ Furthermore, representatives from the Basic Needs Office could attend these even
     Source: "CSULA's University Times, "Harvesting community at the local farmers market" " .
   </figcaption>
 </figure>
-
-
-In addition to campus tabling, farmers market-style events could be introduced to improve food accessibility for students living in Isla Vista. Since a large portion of UCSB's undergraduate population lives in Isla Vista, also holding events within the community could make free food resources available to students who face any time and location barriers.
 
 California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh. 
 
