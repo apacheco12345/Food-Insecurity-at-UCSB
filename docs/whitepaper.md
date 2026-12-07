@@ -14,22 +14,10 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 
 <div className="byline">
-  <div className="author-card">
-    <strong>Megan Kennedy</strong>
-    <span>UC Santa Barbara</span>
-  </div>
-  <div className="author-card">
-    <strong>Kiera Anne Vocal</strong>
-    <span>UC Santa Barbara</span>
-  </div>
-  <div className="author-card">
-    <strong>Adrian Pacheco</strong>
-    <span>UC Santa Barbara</span>
-  </div>
-  <div className="author-card">
-    <strong>Jericho Sabangan</strong>
-    <span>UC Santa Barbara</span>
-  </div>
+<span>**Megan Kennedy**<br/>UC Santa Barbara</span>
+<span>**Kiera Anne Vocal**<br/>UC Santa Barbara</span>
+<span>**Adrian Pacheco**<br/>UC Santa Barbara</span>
+<span>**Jericho Sabangan**<br/>UC Santa Barbara</span>
 </div>
 
 
