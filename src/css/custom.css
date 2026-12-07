@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 :root {
   --ifm-color-primary: #87a330;
@@ -9,8 +9,8 @@
   --ifm-color-primary-lighter: #cad593;
   --ifm-color-primary-lightest: #FFFFFF;
 
-  --ifm-font-family-base: 'Instrument Serif', serif;
-  --ifm-heading-font-family: 'Instrument Serif', serif;
+  --ifm-font-family-base: 'Source Serif 4', serif;
+  --ifm-heading-font-family: 'Source Serif 4', serif;
 
   --ifm-background-color: #FFFFFF;
   --ifm-background-surface-color: #FFFFFF;
@@ -29,15 +29,20 @@
 }
 
 body,
+.main-wrapper,
+.theme-doc-markdown,
+.theme-doc-markdown * {
+  font-family: 'Source Serif 4', serif !important;
+}
+
 button,
 input,
 select,
 textarea,
 .menu,
 .menu *,
-.main-wrapper,
-.theme-doc-markdown,
-.theme-doc-markdown *,
+.navbar,
+.navbar *,
 .byline,
 .byline *,
 .timeline,
@@ -48,13 +53,15 @@ table,
 table *,
 .dropdown__menu,
 .dropdown__menu * {
-  font-family: 'Instrument Serif', serif !important;
+  font-family: 'Source Sans 3', sans-serif !important;
 }
 
-.navbar,
-.navbar *,
-.dropdown__menu,
-.dropdown__menu * {
+code,
+pre,
+kbd,
+samp,
+.theme-doc-markdown code,
+.theme-doc-markdown pre {
   font-family: 'JetBrains Mono', monospace !important;
 }
 
