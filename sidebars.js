@@ -33,6 +33,7 @@ const sidebars = {
     {
       type: 'category',
       label: '2. The Problem',
+      href: `${PAPER}#the-problem`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -45,6 +46,7 @@ const sidebars = {
     {
       type: 'category',
       label: '3. Our Study',
+      href: `${PAPER}#our-study`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -56,6 +58,7 @@ const sidebars = {
     {
       type: 'category',
       label: '4. Our Solution',
+      href: `${PAPER}#our-solution`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -68,6 +71,7 @@ const sidebars = {
     {
       type: 'category',
       label: '5. How It Would Work',
+      href: `${PAPER}#how-it-would-work`,
       collapsible: true,
       collapsed: true,
       items: [
@@ -82,9 +86,20 @@ const sidebars = {
     { type: 'link', label: '6. Conclusion', href: `${PAPER}#conclusion` },
 
     {
-      type: 'link',
+      type: 'category',
       label: 'Appendix',
-      href: `${PAPER}#appendix`,
+      collapsible: true,
+      collapsed: true,
+      items: [
+        { type: 'link', label: 'A. Methodology', href: `${PAPER}#methodology`, className: 'sidebar-sublink' },
+        { type: 'link', label: 'B. Limitations', href: `${PAPER}#limitations`, className: 'sidebar-sublink' },
+      ],
+    },
+
+    {
+      type: 'link',
+      label: 'References',
+      href: `${PAPER}#references`,
       className: 'sidebar-contents-minor',
     },
   ],
