@@ -260,7 +260,7 @@ Our main recommended solution is to expand existing food resource outreach throu
       data-external="1"
     />
   </div>
-<p><small> Figure 4. Which proposed solution students picked. </small></p>
+<p><small> <strong>Figure 4.</strong> <em>Which proposed solution students picked.</em></small></p>
 
 Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
