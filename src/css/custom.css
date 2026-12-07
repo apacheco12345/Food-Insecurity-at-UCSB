@@ -631,3 +631,9 @@ iframe[src*="datawrapper.dwcdn.net"] {
     padding: 14px !important;
   }
 }
+
+From these responses, we found the following results:
+
+<p style={{paddingLeft: '25px', fontStyle: 'italic'}}>
+  Select a tab below to view the survey results for each food source.
+</p>
