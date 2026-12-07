@@ -238,15 +238,7 @@ In terms of barriers, we asked our respondents if there has been any reason they
 </figure>
 
 
-From the results we have gathered from our survey as well as the research we have gathered on this topic, we have developed a solution that would increase student use of food resources on and off campus and help bridge the gap between awareness and utilization. When asked what proposed solution people would be most interested in, most people thought having more pop up events near the Arbor on campus would be most useful. Knowing this we have developed a more detailed plan of how we would implement more pop-up events around including free food handouts, farmer's market style events, and cooking demonstrations. More details on the solutions are mentioned under the "Solutions" section later on.
-
-### 3.2 Limitations {#limitations}
-
-Although our survey did provide useful information, there were a few limitations to our research. Our survey had 37 responses, but the results still matched up with similar surveys done by other people. However, since we only received around 37 responses, our findings may not represent the experiences of every UCSB student. Since we didn't really distribute the survey into public spaces (for example: posting the surveys qr codes around the campus) we may have missed out on a more broader range of responses that are outside our social circles or those with different experiences. Most of our responses were from friends and students in organizations we were involved in which could have added a bias towards the survey and affected the variety of perspectives we received.
-
-Another limitation is that our survey relied on students reporting their own experiences with food insecurity and campus resources. Some students may have not remembered their experiences or lied about it, or may have not felt comfortable to share about their situations. This could have affected how well our results reflect the different challenges students face when accessing food assistance.
-
-Another limitation is that our proposed solution has not been fully tested yet. So we cannot be certain how effective it would be to increase the use of food resources. Although our research and survey results suggest that pop-up events could make food resources more accessible we can't be certain how effective it would be until it is actually implemented. Some factors like scheduling, location, and student participation could affect their success. Testing these events and gathering feedback in the future would help us determine how well this solution can address the barriers students experience in food.
+From the results we have gathered from our survey as well as the research we have gathered on this topic, we have developed a solution that would increase student use of food resources on and off campus and help bridge the gap between awareness and utilization. When asked what proposed solution people would be most interested in, most people thought having more pop up events near the Arbor on campus would be most useful. Knowing this we have developed a more detailed plan of how we would implement more pop-up events around including free food handouts, farmer's market style events, and cooking demonstrations. More details on the solutions are mentioned in the following section "Solutions".
 
 ## 4. Our Solution {#our-solution}
 
