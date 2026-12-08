@@ -333,9 +333,12 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
 </figure>
 
 
-Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources.
+Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources. 
 
-Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[15]](#ref-15). Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place.
+Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [15]. 
+
+Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place. Although UC Berkeley has a nutrition class, to combat the barriers stated that students face, having these demonstrations alongside pop-up events will be able to reach students who have limited time. Students could take home printed or digital recipe cards that match items currently available at the pantry, which would make it easier to try the recipe later on their own time. Offering free samples at the demonstration might encourage students who are unsure about unfamiliar ingredients. 
+
 
 ## 5. How it would work {#how-it-would-work}
 
