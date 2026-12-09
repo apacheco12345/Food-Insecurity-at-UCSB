@@ -28,8 +28,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
   />
   <figcaption>
     <strong>Figure A.</strong> A campus plaza at
-    UC Santa Barbara. Source: UCSB Conference
-    & Hospitality Services.
+    UC Santa Barbara. <em> Source: UCSB Conference
+    & Hospitality Services.</em>
   </figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ From these results, it was determined that the best solution would be to increas
   <figcaption>
     <strong>Figure B.</strong> Fresh produce available
     through the UCSB Associated Students Food Bank.
-    Source: Wellbeing @ UCSB, UC Santa Barbara.
+    <em> Source: Wellbeing @ UCSB, UC Santa Barbara. </em>
   </figcaption>
 </figure>
 
@@ -104,8 +104,8 @@ In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank 
   <figcaption>
     <strong>Figure C.</strong> An early look at UCSB's
     Associated Students Food Bank initiative in 2011.
-    Source: UCSB News, "UCSB's Associated Students
-    to Launch Campus's First Food Bank."
+    <em> Source: UCSB News, "UCSB's Associated Students
+    to Launch Campus's First Food Bank." </em>
   </figcaption>
 </figure>
 
@@ -185,7 +185,7 @@ style={{ width: '100%', border: 'none' }}
   ></iframe>
 </TabItem>
 </Tabs>
-<p className="paper-chart-caption"><strong>Figure 1.</strong> Student-reported sources of food during a typical week at UCSB. Source: group survey (n = 37), Datawrapper.</p>
+<p className="paper-chart-caption"><strong>Figure 1.</strong> Student-reported sources of food during a typical week at UCSB. <em> Source: group survey (n = 37), Datawrapper.</em></p>
 
 
 In terms of food habits, most of our respondents agreed to buying and cooking their own food. Approximately **73%** said they buy their food from grocery stores often or very often and approximately **70%** said they never eat in the dining halls, which makes sense since most of our students are upperclassmen and not on a meal plan.
@@ -212,7 +212,7 @@ style={{ width: '100%', border: 'none' }}
 ></iframe>
 </TabItem>
 </Tabs>
-<p className="paper-chart-caption"><strong>Figure 2.</strong> Responses to two food affordability questions about the past 30 days. Source: group survey (n = 37), Datawrapper.</p>
+<p className="paper-chart-caption"><strong>Figure 2.</strong> Responses to two food affordability questions about the past 30 days.<em> Source: group survey (n = 37), Datawrapper.</em></p>
 
 In terms of awareness of resources, almost everyone, **95%**, were familiar with CalFresh and **92%** with the A.S. Food Bank. Outside of those two resources, awareness decreases. Only about **50% were familiar with the Basic Needs Office and only **24%** were familiar with the Miramar Food Pantry.
 
@@ -235,7 +235,7 @@ In terms of barriers, we asked our respondents if there has been any reason they
     />
 </div>
 <figcaption>
-    <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs?
+    <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs? <em> Source: group survey (n = 37), Datawrapper.</em>
   </figcaption>
 </figure>
 
@@ -260,7 +260,7 @@ Our main recommended solution is to expand existing food resource outreach throu
       data-external="1"
     />
   </div>
-<p className="paper-chart-caption"><strong>Figure 4.</strong> Which proposed solution students picked</p>
+<p className="paper-chart-caption"><strong>Figure 4.</strong> Which proposed solution students picked <em> Source: group survey (n = 37), Datawrapper.</em></p>
 
 Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
@@ -277,8 +277,8 @@ Although UCSB already provides several food assistance programs, including the A
     at an organized UCSB campus event.
     This illustrates the type of outreach setting
     proposed in our solution.
-    Source: The Daily Nexus,
-    "A Little 'Taste of UCSB'."
+    <em> Source: The Daily Nexus,
+    "A Little 'Taste of UCSB'." </em>
   </figcaption>
 </figure>
 
@@ -293,8 +293,8 @@ Pop-up events directly address the time and location barriers many students face
   />
   <figcaption>
     <strong>Figure E.</strong> UCI's Mobile Food Pantry parked along a path at a student housing community.
-    Source: Spectrum News,
-    "UCI brings basic needs to students in mobile food pantry"
+   <em> Source: Spectrum News,
+    "UCI brings basic needs to students in mobile food pantry" </em>
   </figcaption>
 </figure>
 
@@ -319,7 +319,7 @@ In addition to campus tabling, farmers market-style events could be introduced t
     farmers market stand advertised at California State University at Los Angeles .
     This illustrates the type of market-style event
     proposed in our solution.
-    Source: "CSULA's University Times, "Harvesting community at the local farmers market" " .
+    <em> Source: "CSULA's University Times, "Harvesting community at the local farmers market" </em>
   </figcaption>
 </figure>
 
@@ -337,9 +337,9 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
   />
   <figcaption>
     <strong>Figure G.</strong> Students participating in a
-    teaching kitchen activity. Source: UC Agriculture
+    teaching kitchen activity. <em> Source: UC Agriculture
     and Natural Resources, "Teaching Kitchen Course
-    Helps Improve College Students' Food Security."
+    Helps Improve College Students' Food Security." </em>
   </figcaption>
 </figure>
 
@@ -353,17 +353,17 @@ Cooking lessons could be held at the campus pop-up events as well as near the fo
 
 ## 5. How it would work {#how-it-would-work}
 
-Our plan would roll out in three phases over 2027, starting small and adding more events as we learn what works (Figure 8). It’s realistic because it uses programs and people UCSB already has. 
+Our plan would roll out in three phases over 2027, starting small and adding more events as we learn what works [Figure 5]. It’s realistic because it uses programs and people UCSB already has. 
 
   <img
     src="/Food-Insecurity-at-UCSB/img/timelinefigure.png"
     alt="Implementation Timeline"
   />
-<p className="paper-chart-caption"><strong>Figure 5.</strong> Implementation timeline</p>
+<p className="paper-chart-caption"><strong>Figure 5.</strong> Implementation timeline <em>Datawrapper.</em></p>
 
 ### Phase 1: Short Term (Winter 2027) – Start Weekly Pop-Ups {#phase-1}
 
-The first phase would launch a weekly pop-up table near the Arbor on the same day each week, such as “Free Fruit Tuesdays at the Arbor.” The A.S. Food Bank would provide the food and Basic Needs Advising Center staff would answer CalFresh questions. During this phase, the QR code page listing every resource would also be created.
+The first phase would launch a weekly pop-up table near the Arbor on the same day each week, such as “Free Fruit Tuesdays at the Arbor” [Figure H]. The A.S. Food Bank would provide the food and Basic Needs Advising Center staff would answer CalFresh questions. During this phase, the QR code page listing every resource would also be created.
 
 <div style={{ float: 'right', width: '250px', marginLeft: '20px', marginBottom: '10px' }}>
   <img
@@ -418,11 +418,11 @@ Moving forward, by making resources more **visible, convenient, and approachable
 
 ### A. Methodology {#methodology}
 
-Survey design. We designed the survey in Google Forms. It had 19 questions in five parts: (1) food habits, including how often students get food from sources like grocery stores, dining halls, and campus pantries; (2) two questions on signs of food insecurity in the past 30 days, one about worrying about running out of food (scale of 1 to 5) and one about eating less because of cost (yes/no); (3) which UCSB food resources students had heard of, where they heard about them, how often they used each one, and what they knew about CalFresh eligibility; (4) how easy it was to find information, which barriers made resources harder to use, how students prefer to hear about resources, and which proposed solution they found most useful; and (5) demographics, including year, transfer status, housing, meal plan, and gender. Some questions allowed multiple answers and the proposed solution question allowed one. 
+**Survey design.** We designed the survey in Google Forms. It had 19 questions in five parts: (1) food habits, including how often students get food from sources like grocery stores, dining halls, and campus pantries; (2) two questions on signs of food insecurity in the past 30 days, one about worrying about running out of food (scale of 1 to 5) and one about eating less because of cost (yes/no); (3) which UCSB food resources students had heard of, where they heard about them, how often they used each one, and what they knew about CalFresh eligibility; (4) how easy it was to find information, which barriers made resources harder to use, how students prefer to hear about resources, and which proposed solution they found most useful; and (5) demographics, including year, transfer status, housing, meal plan, and gender. Some questions allowed multiple answers and the proposed solution question allowed one. 
 
-Sampling and distribution.The survey was open to UCSB undergraduates and was shared in early November 2026 through our own networks, including clubs, roomates, group chats, and social media. Participation was voluntary. We received 37 responses. Most respondents were third or fourth year students (26 of 37), female (25 of 37), line in Isla Vista (29 of 37) and not on a meal plan (29 of 37). Only 3 were transfer students. 
+**Sampling and distribution.** The survey was open to UCSB undergraduates and was shared in early November 2026 through our own networks, including clubs, roomates, group chats, and social media. Participation was voluntary. We received 37 responses. Most respondents were third or fourth year students (26 of 37), female (25 of 37), line in Isla Vista (29 of 37) and not on a meal plan (29 of 37). Only 3 were transfer students. 
 
-Analysis. We transported the responses from Google Forms into Google Sheets. Since some questions allowed multiple selections, we used Google Sheets formulas to count and calculate the responses, then summarized the data with pivot tables. This let us break down results by question and cross reference data, such as comparing how often at risk students used each resource. We defined “at risk” students as those who rated their worry about running out of food at 3 or higher, or who said they had eaten less because they couldn’t afford food. Percentages use all 37 responses unless a question was skipped (for example, 34 students answered the barriers question). The cleaned data was then made into charts using Datawrapper. 
+**Analysis.** We transported the responses from Google Forms into Google Sheets. Since some questions allowed multiple selections, we used Google Sheets formulas to count and calculate the responses, then summarized the data with pivot tables. This let us break down results by question and cross reference data, such as comparing how often at risk students used each resource. We defined “at risk” students as those who rated their worry about running out of food at 3 or higher, or who said they had eaten less because they couldn’t afford food. Percentages use all 37 responses unless a question was skipped (for example, 34 students answered the barriers question). The cleaned data was then made into charts using Datawrapper. 
 
 
 ### B. Limitations {#limitations}
