@@ -63,7 +63,7 @@ From these results, it was determined that the best solution would be to increas
 
 ### 2.1 History of the Issue {#history-of-the-issue}
 
-Researchers have studied food insecurity in U.S households for a long time, but they only started looking closely at college students in the last fifteen years or so. As the financial challenges of attending college became more recognized, universities began developing food assistance programs to support students who struggled to afford consistent access to food.
+Researchers have studied food insecurity in U.S households for a long time, but they only started looking closely at college students in the last fifteen years. As the financial challenges of attending college became more recognized, universities began developing food assistance programs to support students who struggled to afford consistent access to food.
 
 In California, the University of California (UC) schools took the lead in addressing food insecurity across their campuses. In 2015, a survey of 8,705 students across all 10 UC campuses, including UCSB, found that 40% were food insecure [[2]](#ref-2). UCSB was actually ahead of this. Associated Students opened the campus's first food bank in 2011 after students told advisors they couldn't afford food [[3]](#ref-3). Since then, universities have continued expanding food assistance programs, including campus food pantries, meal donation programs, and direct CalFresh support.
 
@@ -73,17 +73,17 @@ However, when the COVID-19 pandemic hit, it highlighted the ongoing issues as mo
 
 Today, most research agrees on three things.
 
-**1. Food Insecurity is common.** A 2023 review found that rates on college campuses range from 19% to 56%, which is often about four times the national average. The same review said that about 44% of UC students experience food insecurity [[4]](#ref-4).
+**1. Food Insecurity is common.** A 2023 review found that rates on college campuses range from **19% to 56%**, which is often about four times the national average. The same review said that about **44%** of UC students experience food insecurity [[4]](#ref-4).
 
 **2. It hurts students' grades and health.** The UC study of 8,705 students linked food insecurity to lower GPAs and worse mental health [[2]](#ref-2). It's hard to focus in class or study for a midterm when you're hungry or stressed about money.
 
-**3. Students don't use the resources that exist.** This is the part our project focuses on. At UC Davis, transfer students were 84% more likely to be food insecure but 39% less likely to use campus food resources [[5]](#ref-5).
+**3. Students don't use the resources that exist.** This is the part our project focuses on. At UC Davis, transfer students were **84%** more likely to be food insecure but **39%** less likely to use campus food resources [[5]](#ref-5).
 
 Researchers point to two main reasons for this gap:
 
-**1. Not enough information** : It's possible that students aren't using the resources available to them because there isn't much information about them, or because the information is hard to find. Another UC Davis survey found that many students weren't sure if they qualified for CalFresh, and students who knew more about it were more likely to use it [[6]](#ref-6). The rules really are confusing. College students between 18 and 49 who are enrolled at least half-time have to meet a specific exemption, like getting a Cal Grant A or B or being eligible for work study, before they can qualify [[7]](#ref-7). 
+>**1. Not enough information** : It's possible that students aren't using the resources available to them because there isn't much information about them, or because the information is hard to find. Another UC Davis survey found that many students weren't sure if they qualified for CalFresh, and students who knew more about it were more likely to use it [[6]](#ref-6). The rules really are confusing. College students between 18 and 49 who are enrolled at least half-time have to meet a specific exemption, like getting a Cal Grant A or B or being eligible for work study, before they can qualify [[7]](#ref-7). 
 
-**2. Stigma**  : It's also possible that people don't use the resources because they're afraid of being judged or are embarrassed about needing help. In interviews with 49 students in the Inland Empire, researchers found that students didn't want to use campus resources or talk about their food insecurity, even when they needed help [[8]](#ref-8).
+>**2. Stigma**  : It's also possible that people don't use the resources because they're afraid of being judged or are embarrassed about needing help. In interviews with 49 students in the Inland Empire, researchers found that students didn't want to use campus resources or talk about their food insecurity, even when they needed help [[8]](#ref-8).
 
 
 The good news is that outreach seems to work. A survey of 1,513 food pantry users across the UC campuses found that most of them heard about the food pantry from a friend, but the students who heard about it from the Pantry or Basic Needs staff ended up using it more often [[9]](#ref-9). This makes sense, since staff can explain how these resources work and answer questions right away. More advertising and more chances for students to talk to staff could help increase how many students use the resources.
