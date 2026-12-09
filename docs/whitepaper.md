@@ -324,9 +324,9 @@ In addition to campus tabling, farmers market-style events could be introduced t
   </figcaption>
 </figure>
 
-California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh. 
+California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh [[13]] (#ref-13). 
 
-UCSB can collaborate with local vendors and the Goleta Farmers Market at Camino Real Marketplace, which already accepts EBT and participates in the Market Match program [[13]](#ref-13). Market Match allows eligible Calfresh participants to exchange their EBT balance for funds to purchase fresh fruits and vegetables at local farmers markets. At the Goleta and Santa Barbara Farmers Markets, eligible participants can receive up to $10 in matching funds for fresh produce and other products [[14]](#ref-14).
+UCSB can collaborate with local vendors and the Goleta Farmers Market at Camino Real Marketplace, which already accepts EBT and participates in the Market Match program [[14]](#ref-14). Market Match allows eligible Calfresh participants to exchange their EBT balance for funds to purchase fresh fruits and vegetables at local farmers markets. At the Goleta and Santa Barbara Farmers Markets, eligible participants can receive up to $10 in matching funds for fresh produce and other products [[15]](#ref-15).
 
 UCSB could invite vendors to organize monthly farmers market-style events in Isla Vista. These events could also include an informational table where students can learn how to use EBT and access Market Match. This would provide students with more opportunities to access fresh produce while introducing them to food assistance programs that they may not be familiar with.
 
@@ -347,7 +347,7 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
 
 Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources. 
 
-Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [15]. 
+Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [16]. 
 
 Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place. Although UC Berkeley has a nutrition class, to combat the barriers stated that students face, having these demonstrations alongside pop-up events will be able to reach students who have limited time. Students could take home printed or digital recipe cards that match items currently available at the pantry, which would make it easier to try the recipe later on their own time. Offering free samples at the demonstration might encourage students who are unsure about unfamiliar ingredients. 
 
@@ -465,10 +465,11 @@ Testing these events and gathering feedback in the future would help us determin
 
 <a id="ref-12"></a>[12] UC Regents, "UC Irvine's Basic Needs Center to Launch Mobile Food Pantry on Nov. 15," UC Irvine News, University of California, Irvine, Nov. 13, 2023. Accessed: Nov. 22, 2026. [Online]. Available: https://news.uci.edu/2023/11/13/uc-irvines-basic-needs-center-to-launch-mobile-food-pantry-on-nov-15/
 
-<a id="ref-13"></a>[13] "Partners | Market Match," Marketmatch.org, 2026. https://marketmatch.org/our-partners/ (accessed Nov. 22, 2026).
+<a id="ref-13"></a>[13] J. Chavarria, "Harvesting Community at The Local Farmers Market," University Times. Accessed: Dec. 9, 2026. [Online]. Available: https://csulauniversitytimes.com/harvesting-community-at-the-local-farmers-market/. 
 
-<a id="ref-14"></a>[14] Santa Barbara Certified Farmers Market Association, "Programs," Santa Barbara Certified Farmers Market Association. https://www.sbfarmersmarket.org/general-7.
+<a id="ref-14"></a>[14] "Partners | Market Match," Marketmatch.org, 2026. https://marketmatch.org/our-partners/ (accessed Nov. 22, 2026).
 
-<a id="ref-15"></a>[15] M. Hsu, "Teaching Kitchen Course Helps Improve College Students' Food Security," UC Agriculture and Natural Resources. Accessed: Nov. 22, 2026. [Online]. Available: https://ucanr.edu/blog/food-blog/article/teaching-kitchen-course-helps-improve-college-students-food-security
+<a id="ref-15"></a>[15] Santa Barbara Certified Farmers Market Association, "Programs," Santa Barbara Certified Farmers Market Association. https://www.sbfarmersmarket.org/general-7.
 
+<a id="ref-16"></a>[16] M. Hsu, "Teaching Kitchen Course Helps Improve College Students' Food Security," UC Agriculture and Natural Resources. Accessed: Nov. 22, 2026. [Online]. Available: https://ucanr.edu/blog/food-blog/article/teaching-kitchen-course-helps-improve-college-students-food-security
 </div>
