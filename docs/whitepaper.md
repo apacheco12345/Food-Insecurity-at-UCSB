@@ -90,7 +90,7 @@ The good news is that outreach seems to work. A survey of 1,513 food pantry user
 
 ### 2.3 What this looks like at UCSB {#what-this-looks-like-at-ucsb}
 
-Since the implementation of the A.S. Campus food bank at UCSB in 2011, rates of food insecurity have still remained high. According to an article from the Daily Nexus, food insecurity among college students rose quickly after the Covid-19 pandemic, and the A.S. Food Bank saw a big increase in clients after COVID [[10]](#ref-10). In the 2022 UC Undergraduate Experience Survey, 24% of UCSB students had very low food security and another 19% had low food security, so 43% total [[11]](#ref-11). A.S. Basic Needs did their own survey in 2023 and got the exact same number, 43% of undergrads [[10]](#ref-10), which means almost half of the students on our campus are dealing with this.
+Since the implementation of the A.S. Campus food bank at UCSB in 2011, rates of food insecurity have still remained high. According to an article from the Daily Nexus, food insecurity among college students rose quickly after the Covid-19 pandemic, and the A.S. Food Bank saw a big increase in clients after COVID [[10]](#ref-10). In the 2022 UC Undergraduate Experience Survey, **24%** of UCSB students had very low food security and another **19%** had low food security, so 43% total [[11]](#ref-11). A.S. Basic Needs did their own survey in 2023 and got the exact same number, **43%** of undergrads [[10]](#ref-10), which means almost half of the students on our campus are dealing with this.
 
 In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank at the time, mentions increasing funding and expanding their resources to groups who aren't on campus through a mobile food pantry that goes to Isla Vista and other parts of campus [[10]](#ref-10). We thought this was a realistic and feasible idea that could increase the number of students using the Food Bank. Since her plan was about extending outreach, we took parts of it and worked them into our own proposed solution.
 
@@ -112,14 +112,15 @@ In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank 
 
 ## 3. Our Study {#our-study}
 
-We ran our own survey of UCSB undergraduates through Google Forms, shared through our clubs, roommates, group chats, and social media. It asked about food habits, difficulty affording groceries, awareness and use of food resources, knowledge of CalFresh eligibility, barriers to finding information, and which solutions students thought would help most.
+We conducted a survey of UCSB undergraduates through Google Forms, shared through our clubs, roommates, group chats, and social media. It asked about food habits, difficulty affording groceries, awareness and use of food resources, knowledge of CalFresh eligibility, barriers to finding information, and which solutions students thought would help most.
 
 We ran our own survey because most existing research focuses on other campuses, like UC Davis or schools in other states, and we wanted data specific to UCSB. Most studies also don't look at how well current resources are working. Our goal is to re-evaluate how useful UCSB's existing resources are and make them easier to use.
 
 We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn’t fully represent all of UCSB but still gave us some useful results. 
 
+:::note
 The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations. 
-
+:::
 ### 3.1 Results {#results}
 
 
