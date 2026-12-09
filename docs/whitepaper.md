@@ -289,6 +289,21 @@ Although UCSB already provides several food assistance programs, including the A
 
 Pop-up events directly address the time and location barriers many students face. Instead of asking students to go out of their way to visit a pantry or office, these events would bring food and information directly to the locations students already frequent. This matters most for students who are struggling with food but not using the resources, which based on **75%** of our responses. Many of them named timing and location as the reason, and a table they walk past between classes takes away any extra trips. Similar approaches have been implemented at other California universities. University of California, Irvine (UCI), Basic Needs Center operates both a traditional food pantry and mobile food pantry that brings groceries closer to student residential communities. UCI rotates its mobile food pantry that brings groceries closer to students residentials [[12]](#ref-12). This approach allows students to access food assistance without having to travel to the main pantry.
 
+<figure className="paper-figure">
+  <img
+    src="/Food-Insecurity-at-UCSB/img/ucimobliepantry.jpeg"
+    alt="UCI's Mobile Food Pantry"
+    loading="lazy"
+  />
+  <figcaption>
+    <strong>Figure E.</strong> UCI's Mobile Food Pantry parked along a path at a student housing community.
+    Source: Spectrum News,
+    "UCI brings basic needs to students in mobile food pantry"
+  </figcaption>
+</figure>
+
+
+
 Our approach would be to establish regular tabling events near the Arbor and other highly populated areas on campus. Since these locations receive significant student traffic throughout the day, they would provide an effective opportunity to introduce students to available food resources. These tables could offer free produce, snacks, and grab-and-go food while distributing flyers with QR codes that direct students to a centralized page listing UCSB's food assistance programs. The information could include the A.S. Food Bank, campus food pantries, the A.S. Food Bank Vending Machine, and CalFresh application assistance.
 
 Furthermore, representatives from the Basic Needs Office could attend these events to answer questions and explain how students can qualify for and apply for CalFresh. This helps students who aren't sure if they qualify, since the CalFresh rules for college students are confusing and staff can explain them on the spot and promote the online pre-screen form that Basic Needs has. It can also help students who might feel embarrassed about needing help, since grabbing a snack at a busy table is less intimidating than walking into an office. Overall, these events allow students to receive food assistance and information in convenient locations rather than having to independently search for each resource.
@@ -304,7 +319,7 @@ In addition to campus tabling, farmers market-style events could be introduced t
     loading="lazy"
   />
   <figcaption>
-    <strong>Figure E.</strong> Fresh produce at a
+    <strong>Figure F.</strong> Fresh produce at a
     farmers market stand advertised at California State University at Los Angeles .
     This illustrates the type of market-style event
     proposed in our solution.
@@ -325,7 +340,7 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
     alt="Students preparing meals in a teaching kitchen"
   />
   <figcaption>
-    <strong>Figure F.</strong> Students participating in a
+    <strong>Figure G.</strong> Students participating in a
     teaching kitchen activity. Source: UC Agriculture
     and Natural Resources, "Teaching Kitchen Course
     Helps Improve College Students' Food Security."
@@ -342,94 +357,51 @@ Cooking lessons could be held at the campus pop-up events as well as near the fo
 
 ## 5. How it would work {#how-it-would-work}
 
-### 5.1 Partners {#partners}
+Our plan would roll out in three phases over 2027, starting small and adding more events as we learn what works (Figure 8). It’s realistic because it uses programs and people UCSB already has. 
 
-Our solution would be realistic to set up because it uses programs and people UCSB already has.
+<figure className="paper-figure">
+  <img
+    src="/Food-Insecurity-at-UCSB/img/timelinefigure.png"
+    alt="Implementation Timeline"
+  />
+  <figcaption>
+    <strong>Figure 5.</strong> Implementation timeline
+  </figcaption>
+</figure>
 
-| Partner | What they could do |
-| :---- | :---- |
-| **A.S. Food Bank** | Provide the food for tabling and advertise the events to students who are already registered with them |
-| **Basic Needs Advising Center** | Send staff to answer CalFresh questions |
-| **UCSB Dining** | Provide chefs and kitchen space for the cooking demos |
-| **Santa Barbara farmer's markets and local vendors** | Help with Isla Vista events |
-| **Student organizations** | Help run events and spread the word, since our survey showed that friends are the main way students hear about resources |
+### Phase 1: Short Term (Winter 2027) – Start Weekly Pop-Ups {#phase-1}
 
-### 5.2 Timeline {#timeline}
+The first phase would launch a weekly pop-up table near the Arbor on the same day each week, such as “Free Fruit Tuesdays at the Arbor.” The A.S. Food Bank would provide the food and Basic Needs Advising Center staff would answer CalFresh questions. During this phase, the QR code page listing every resource would also be created.
 
-We suggest starting out small and building up over the 2027 school year.
 
-<div className="timeline">
-  <div className="timeline-item">
-    <div className="timeline-dot">1</div>
-    <div className="timeline-card">
-      <div className="timeline-head"><strong>Winter 2027</strong><span>Start small</span></div>
-      <ul>
-        <li>Weekly tabling starts at the Arbor on the same day each week</li>
-        <li>The QR code resource page gets made</li>
-        <li>Someone starts keeping track of attendance</li>
-      </ul>
-    </div>
-  </div>
-  <div className="timeline-item">
-    <div className="timeline-dot">2</div>
-    <div className="timeline-card">
-      <div className="timeline-head"><strong>Spring 2027</strong><span>Build up</span></div>
-      <ul>
-        <li>A monthly farmer's market style event is added in Isla Vista</li>
-        <li>A couple of cooking demos</li>
-        <li>More tabling near the library</li>
-      </ul>
-    </div>
-  </div>
-  <div className="timeline-item timeline-item--review">
-    <div className="timeline-dot">3</div>
-    <div className="timeline-card">
-      <div className="timeline-head"><strong>End of Spring 2027</strong><span>Check what worked</span></div>
-      <ul>
-        <li>Send our survey out again to more students</li>
-        <li>Compare Food Bank sign ups and CalFresh applications to the year before</li>
-        <li>Decide which events are worth keeping</li>
-      </ul>
-    </div>
-  </div>
-</div>
+  <img
+    src="/Food-Insecurity-at-UCSB/img/mockupflyer.png"
+    alt="Free Fruit Tuesdays at the Arbor"
+  />
 
-### 5.3 Advertising the Events {#advertising-the-events}
+Events would also be advertised the way students said they prefer to hear about resources, which was through UCSB emails and websites and on the A.S. and Basic Needs Instagram accounts. Student organizations could help staff the tables and spread the word, and events should encourage students to bring a friend, since **81%** of our respondents first heard about food resources from friends. From the first event on, someone would keep track of attendance and QR code scans. To keep responsibilities clear, the A.S. Food Bank would be in charge of food and supplies, the Basic Needs Advising Center would be in charge of staffing the CalFresh questions and the QR code page, and student volunteers would help set up, hand out flyers, and count attendance. 
 
-Our Survey also gives us an idea of how to advertise these events. Students said they would like to hear about food resources through UCSB emails or websites and social media, so events should be posted on the A.S. and Basic Needs Instagram accounts and sent out through school's emails. And since most students hear about resources from their friends, the events should encourage people to bring a friend.
+The main new costs would be printing flyers, event supplies, and extra food for the tables. The A.S. Food Bank’s 2024-25 budget was $697,631, with 85% coming from student fees [10], so a small part of that budget or a small grant could pay for a trial run. 
 
-:::tip[Keep a set schedule]
-Having a set schedule, like "Free Fruit Tuesdays at the Arbor," would make it easier for students to remember and plan around.
-:::
 
-### 5.4 Measuring Success {#measuring-success}
+### Phase 2: Medium Term (Spring 2027) – Expand to Isla Vista {#phase-2}
 
-To see if the events are actually working, UCSB could keep track of:
+Once the weekly tables are running, the second phase would add a monthly farmers market-style event in Isla Vista, organized with local vendors and the Santa Barbara Certified Farmers Market Association, with an informational table about EBT and Market Match. UCSB Dining could provide chefs and kitchen space for a few cooking demonstrations, held at the IV events and at a second table near the library. This phase extends the program to students who live off campus and aren’t on campus every day. 
 
-- How many students come to each event
-- How many people scan the QR code
-- Whether new Food Bank sign-ups and CalFresh applications go up compared to the year before
+The Isla Vista events could be held in a central location such as Aniq’Oyo’ Park, with permission from the local park district, on a weekend or late afternoon when students aren’t in class. Each event would have three parts: 
 
-A follow up survey could also check if more at risk students are using the resources.
+**1.** Vendor tables selling fresh produce.
 
-:::note[Our goal for the first year]
-Get the number of at risk students who rarely or never use the A.S. Food Bank from **75%** down to **under 50%**.
-:::
+**2.** A free produce table supplied by A.S. Food Bank.
 
-### 5.5 Cost {#cost}
+**3.** An information table where Basic Needs staff explain EBT, Market Match, and CalFresh eligibility.
 
-Since this plan mostly uses staff and food UCSB already has, the main new costs would be in advertising. Things like:
+Holding the event on the same day every month, like the weekly arbor tables, would make it easier for students to remember and plan around. 
 
-- Printing flyers
-- Event supplies
-- Extra food for the tables
+### Phase 3: Long Term (Summer 2027 and On) – Evaluate and Keep Going {#phase-3}
 
-A small part of the A.S. Food Bank's budget or a small grant could pay for a trial run.
+At the end of the school year, we would send our survey out again to a larger group of students and compare A.S. Food Bank sign-ups and CalFresh applications to the year before. The goal for the first year is to get the share of at risk students who rarely or never use the A.S. Food Bank from **75%** down to under **50%**. Based on attendance, QR scans, and the new survey, UCSB could keep the events that worked best and drop the ones that didn’t. In the long term, these events could work together with the mobile food pantry that the A.S. Food Bank has already proposed for Isla Vista [10]. The UC Office of the President has funded similar projects before, such as UC Irvine’s mobile pantry [12], which could be a source of funding to make the program permanent.
 
-| Where the money could come from | Why it works |
-| :---- | :---- |
-| **A.S. Food Bank budget** | It was $697,631 for 2024-2025, and 85% of it comes from student fees [[10]](#ref-10) |
-| **A small grant** | The UC Office of the President has paid for similar projects at other campuses, like UC Irvine's mobile pantry [[12]](#ref-12) |
 
 ## 6. Conclusion {#conclusion}
 
@@ -437,7 +409,7 @@ UCSB already has the A.S. Food Bank, campus pantries, and CalFresh assistance, b
 
 These proposed events would make UCSB's existing food assistance programs more accessible, visible, and easier to navigate. Our plan is realistic because it focuses on improving the visibility and accessibility of resources UCSB already offers. Although our survey had a limited number of responses and our proposed solution has not yet been tested, in our timeline we recommend starting with a smaller implementation during the 2027 academic year. Starting with the smaller pop-up events will allow UCSB to evaluate student participation, gather helpful feedback, and then identify which approaches are the most effective.
 
-Moving forward, by making resources more visible, convenient, and approachable, UCSB can reduce barriers that prevent students from accessing support and ensure that existing resources reach the students who need them most.
+Moving forward, by making resources more **visible, convenient, and approachable**, UCSB can reduce barriers that prevent students from accessing support and ensure that existing resources reach the students who need them most.
 
 ---
 
@@ -445,7 +417,11 @@ Moving forward, by making resources more visible, convenient, and approachable, 
 
 ### A. Methodology {#methodology}
 
-To analyze the responses, we pulled the responses from the Google Forms data into Google Sheets. Since we allowed multiple selection questions, we also used Google Sheets formulas to count and calculate the responses, then summarized the data using pivot tables. This lets us break down results by questions and cross-reference various data, such as comparing how often students who have indications of food insecurity used each resource. Then the information was cleaned and constructed into charts to display using Datawrapper.
+Survey design. We designed the survey in Google Forms. It had 19 questions in five parts: (1) food habits, including how often students get food from sources like grocery stores, dining halls, and campus pantries; (2) two questions on signs of food insecurity in the past 30 days, one about worrying about running out of food (scale of 1 to 5) and one about eating less because of cost (yes/no); (3) which UCSB food resources students had heard of, where they heard about them, how often they used each one, and what they knew about CalFresh eligibility; (4) how easy it was to find information, which barriers made resources harder to use, how students prefer to hear about resources, and which proposed solution they found most useful; and (5) demographics, including year, transfer status, housing, meal plan, and gender. Some questions allowed multiple answers and the proposed solution question allowed one. 
+
+Sampling and distribution.The survey was open to UCSB undergraduates and was shared in early November 2026 through our own networks, including clubs, roomates, group chats, and social media. Participation was voluntary. We received 37 responses. Most respondents were third or fourth year students (26 of 37), female (25 of 37), line in Isla Vista (29 of 37) and not on a meal plan (29 of 37). Only 3 were transfer students. 
+
+Analysis. We transported the responses from Google Forms into Google Sheets. Since some questions allowed multiple selections, we used Google Sheets formulas to count and calculate the responses, then summarized the data with pivot tables. This let us break down results by question and cross reference data, such as comparing how often at risk students used each resource. We defined “at risk” students as those who rated their worry about running out of food at 3 or higher, or who said they had eaten less because they couldn’t afford food. Percentages use all 37 responses unless a question was skipped (for example, 34 students answered the barriers question). The cleaned data was then made into charts using Datawrapper. 
 
 
 ### B. Limitations {#limitations}
