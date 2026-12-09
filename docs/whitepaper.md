@@ -246,7 +246,7 @@ From the results we have gathered from our survey as well as the research we hav
 
 Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 4].
 
-<figure className="paper-figure">
+
   <div className="standalone-chart">
     <iframe
       title="Which Proposed Solutions Students Picked"
@@ -260,11 +260,7 @@ Our main recommended solution is to expand existing food resource outreach throu
       data-external="1"
     />
   </div>
-      <figcaption>
-    <strong>Figure 4.</strong> Which proposed solution students picked
-  </figcaption>
-</figure>
-
+<p className="paper-chart-caption"><strong>Figure 4.</strong> Which proposed solution students picked</p>
 
 Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
@@ -359,26 +355,23 @@ Cooking lessons could be held at the campus pop-up events as well as near the fo
 
 Our plan would roll out in three phases over 2027, starting small and adding more events as we learn what works (Figure 8). It’s realistic because it uses programs and people UCSB already has. 
 
-<figure className="paper-figure">
   <img
     src="/Food-Insecurity-at-UCSB/img/timelinefigure.png"
     alt="Implementation Timeline"
   />
-  <figcaption>
-    <strong>Figure 5.</strong> Implementation timeline
-  </figcaption>
-</figure>
+<p className="paper-chart-caption"><strong>Figure 5.</strong> Implementation timeline</p>
 
 ### Phase 1: Short Term (Winter 2027) – Start Weekly Pop-Ups {#phase-1}
 
 The first phase would launch a weekly pop-up table near the Arbor on the same day each week, such as “Free Fruit Tuesdays at the Arbor.” The A.S. Food Bank would provide the food and Basic Needs Advising Center staff would answer CalFresh questions. During this phase, the QR code page listing every resource would also be created.
-
 
   <img
     src="/Food-Insecurity-at-UCSB/img/mockupflyer.png"
     alt="Free Fruit Tuesdays at the Arbor"
     style={{ float: 'right', width: '250px', marginLeft: '20px', marginBottom: '10px' }}
   />
+<strong>Figure H.</strong> “Free Fruit Tuesdays at the Arbor” Mock-up Flyer
+
 
 Events would also be advertised the way students said they prefer to hear about resources, which was through UCSB emails and websites and on the A.S. and Basic Needs Instagram accounts. Student organizations could help staff the tables and spread the word, and events should encourage students to bring a friend, since **81%** of our respondents first heard about food resources from friends. From the first event on, someone would keep track of attendance and QR code scans. To keep responsibilities clear, the A.S. Food Bank would be in charge of food and supplies, the Basic Needs Advising Center would be in charge of staffing the CalFresh questions and the QR code page, and student volunteers would help set up, hand out flyers, and count attendance. 
 
