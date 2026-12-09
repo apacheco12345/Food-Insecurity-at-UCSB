@@ -324,7 +324,7 @@ In addition to campus tabling, farmers market-style events could be introduced t
   </figcaption>
 </figure>
 
-California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh [[13]] (#ref-13). 
+California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh [[13]](#ref-13). 
 
 UCSB can collaborate with local vendors and the Goleta Farmers Market at Camino Real Marketplace, which already accepts EBT and participates in the Market Match program [[14]](#ref-14). Market Match allows eligible Calfresh participants to exchange their EBT balance for funds to purchase fresh fruits and vegetables at local farmers markets. At the Goleta and Santa Barbara Farmers Markets, eligible participants can receive up to $10 in matching funds for fresh produce and other products [[15]](#ref-15).
 
@@ -347,7 +347,7 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
 
 Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources. 
 
-Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [16]. 
+Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[16]](#ref-16). 
 
 Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place. Although UC Berkeley has a nutrition class, to combat the barriers stated that students face, having these demonstrations alongside pop-up events will be able to reach students who have limited time. Students could take home printed or digital recipe cards that match items currently available at the pantry, which would make it easier to try the recipe later on their own time. Offering free samples at the demonstration might encourage students who are unsure about unfamiliar ingredients. 
 
@@ -383,7 +383,7 @@ The first phase would launch a weekly pop-up table near the Arbor on the same da
 
 Events would also be advertised the way students said they prefer to hear about resources, which was through UCSB emails and websites and on the A.S. and Basic Needs Instagram accounts. Student organizations could help staff the tables and spread the word, and events should encourage students to bring a friend, since **81%** of our respondents first heard about food resources from friends. From the first event on, someone would keep track of attendance and QR code scans. To keep responsibilities clear, the A.S. Food Bank would be in charge of food and supplies, the Basic Needs Advising Center would be in charge of staffing the CalFresh questions and the QR code page, and student volunteers would help set up, hand out flyers, and count attendance. 
 
-The main new costs would be printing flyers, event supplies, and extra food for the tables. The A.S. Food Bank’s 2024-25 budget was $697,631, with 85% coming from student fees [10], so a small part of that budget or a small grant could pay for a trial run. 
+The main new costs would be printing flyers, event supplies, and extra food for the tables. The A.S. Food Bank’s 2024-25 budget was $697,631, with 85% coming from student fees [[10]](#ref-10), so a small part of that budget or a small grant could pay for a trial run. 
 
 
 ### Phase 2: Medium Term (Spring 2027) – Expand to Isla Vista {#phase-2}
@@ -402,7 +402,7 @@ Holding the event on the same day every month, like the weekly arbor tables, wou
 
 ### Phase 3: Long Term (Summer 2027 and On) – Evaluate and Keep Going {#phase-3}
 
-At the end of the school year, we would send our survey out again to a larger group of students and compare A.S. Food Bank sign-ups and CalFresh applications to the year before. The goal for the first year is to get the share of at risk students who rarely or never use the A.S. Food Bank from **75%** down to under **50%**. Based on attendance, QR scans, and the new survey, UCSB could keep the events that worked best and drop the ones that didn’t. In the long term, these events could work together with the mobile food pantry that the A.S. Food Bank has already proposed for Isla Vista [10]. The UC Office of the President has funded similar projects before, such as UC Irvine’s mobile pantry [12], which could be a source of funding to make the program permanent.
+At the end of the school year, we would send our survey out again to a larger group of students and compare A.S. Food Bank sign-ups and CalFresh applications to the year before. The goal for the first year is to get the share of at risk students who rarely or never use the A.S. Food Bank from **75%** down to under **50%**. Based on attendance, QR scans, and the new survey, UCSB could keep the events that worked best and drop the ones that didn’t. In the long term, these events could work together with the mobile food pantry that the A.S. Food Bank has already proposed for Isla Vista [[10]](#ref-10). The UC Office of the President has funded similar projects before, such as UC Irvine’s mobile pantry [[12]](#ref-12), which could be a source of funding to make the program permanent.
 
 
 ## 6. Conclusion {#conclusion}
