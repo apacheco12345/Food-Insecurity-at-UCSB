@@ -44,7 +44,7 @@ UC Santa Barbara (UCSB) is one example of a college campus that already has a lo
 
 The goal of this project is to find solutions to help advertise these resources better and bridge the gap between knowledge of these resources and actually utilizing them. To determine a solution that best fits the needs of the students, research was needed to understand the scope of the problem. We researched similar studies and analyzed the results of each to get a grasp on how other universities are dealing with this issue. A survey was also created and circulated to UCSB students in hopes of getting more specific data to address food insecurity awareness on UCSB's campus.
 
-From these results, it was determined that the best solution would be to increase pop-up events on and off campus which could include tabling with free food handouts, farmer's market style events, and more. The goal is that with the implementation of more pop up events, there will be higher rates of users and lower rates of food insecurity.
+From these results, it was determined that the best solution would be to increase pop-up events on and off campus which could include tabling with free food handouts, farmer's market style events, and cooking demonstrations. The goal is that with the implementation of more pop up events, there will be higher rates of users and lower rates of food insecurity.
 
 
 <figure className="paper-figure">
