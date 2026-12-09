@@ -112,13 +112,13 @@ In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank 
 
 ## 3. Our Study {#our-study}
 
-For our own project, we conducted our own survey with UCSB undergraduate students about food insecurity through Google Forms and sent it out through our own social groups including clubs, roommates, group chats, and social media. We asked them a range of questions about their current food habits including where they get most of their meals from and whether they have experienced any sort of limitation or feeling that they couldn't comfortably afford groceries. We asked about what food resources they have heard of, where they have heard of them, how often they used any of them and what they knew about CalFresh eligibility. Then we asked if it has been difficult to find information on those resources, what made it difficult to find those resources, and what proposed solutions they thought would be the most useful towards their own experience. At the end of our survey, we asked for some general demographic information to see if that would correlate with any of our results.
+We ran our own survey of UCSB undergraduates through Google Forms, shared through our clubs, roommates, group chats, and social media. It asked about food habits, difficulty affording groceries, awareness and use of food resources, knowledge of CalFresh eligibility, barriers to finding information, and which solutions students thought would help most.
 
-We conducted our own survey because most of the other research we found related to other campuses including UC Davis or schools within other states. We wanted to get specific data for UCSB's community individually and wanted the opportunity to ask questions that some of the other studies didn't focus on. Most studies didn't look at how their current resource infrastructure is working and our goal for our study is to re-evaluate the usefulness of current resources and get more usability out of them.
+We ran our own survey because most existing research focuses on other campuses, like UC Davis or schools in other states, and we wanted data specific to UCSB. Most studies also don't look at how well current resources are working. Our goal is to re-evaluate how useful UCSB's existing resources are and make them easier to use.
 
-We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn't fully represent all of UCSB but still gave us some useful results.
+We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn’t fully represent all of UCSB but still gave us some useful results. 
 
-The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations.
+The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations. 
 
 ### 3.1 Results {#results}
 
