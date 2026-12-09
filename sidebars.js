@@ -71,11 +71,9 @@ const sidebars = {
       collapsible: true,
       collapsed: true,
       items: [
-        { type: 'link', label: '5.1 Partners', href: `${PAPER}#partners`, className: 'sidebar-sublink' },
-        { type: 'link', label: '5.2 Timeline', href: `${PAPER}#timeline`, className: 'sidebar-sublink' },
-        { type: 'link', label: '5.3 Advertising the Events', href: `${PAPER}#advertising-the-events`, className: 'sidebar-sublink' },
-        { type: 'link', label: '5.4 Measuring Success', href: `${PAPER}#measuring-success`, className: 'sidebar-sublink' },
-        { type: 'link', label: '5.5 Cost', href: `${PAPER}#cost`, className: 'sidebar-sublink' },
+        { type: 'link', label: 'Phase 1: Short Term (Winter 2027)', href: `${PAPER}#phase-1`, className: 'sidebar-sublink' },
+        { type: 'link', label: 'Phase 2: Medium Term (Spring 2027)', href: `${PAPER}#phase-2`, className: 'sidebar-sublink' },
+        { type: 'link', label: 'Phase 3: Long Term (Summer 2027 and On)', href: `${PAPER}#phase-3`, className: 'sidebar-sublink' },
       ],
     },
 
