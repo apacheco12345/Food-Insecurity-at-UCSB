@@ -377,6 +377,7 @@ The first phase would launch a weekly pop-up table near the Arbor on the same da
   <img
     src="/Food-Insecurity-at-UCSB/img/mockupflyer.png"
     alt="Free Fruit Tuesdays at the Arbor"
+    style={{ float: 'right', width: '250px', marginLeft: '20px', marginBottom: '10px' }}
   />
 
 Events would also be advertised the way students said they prefer to hear about resources, which was through UCSB emails and websites and on the A.S. and Basic Needs Instagram accounts. Student organizations could help staff the tables and spread the word, and events should encourage students to bring a friend, since **81%** of our respondents first heard about food resources from friends. From the first event on, someone would keep track of attendance and QR code scans. To keep responsibilities clear, the A.S. Food Bank would be in charge of food and supplies, the Basic Needs Advising Center would be in charge of staffing the CalFresh questions and the QR code page, and student volunteers would help set up, hand out flyers, and count attendance. 
