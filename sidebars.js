@@ -48,7 +48,8 @@ const sidebars = {
       collapsible: true,
       collapsed: true,
       items: [
-        { type: 'link', label: '3.1 Results', href: `${PAPER}#results`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.1 Surveying UCSB Students', href: `${PAPER}#surveyucsb`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.2 Results', href: `${PAPER}#results`, className: 'sidebar-sublink' },
       ],
     },
 
