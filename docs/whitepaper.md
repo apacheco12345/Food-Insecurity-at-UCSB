@@ -124,10 +124,7 @@ We got a total of 37 survey responses. Most of the people who participated in ou
 >[!note]
 >The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations. 
 
-### 3.2 Results {#results}
-
-
-From these responses, we found the following results:
+### 3.2 Most Students Buy and Cook Their Own Food {#results}
 
 <p style={{paddingLeft: '25px', fontStyle: 'italic'}}>
   Select a tab below to view the survey results for each food source.
@@ -194,6 +191,8 @@ style={{ width: '100%', border: 'none' }}
 
 In terms of food habits, most of our respondents agreed to buying and cooking their own food. Approximately **73%** said they buy their food from grocery stores often or very often and approximately **70%** said they never eat in the dining halls, which makes sense since most of our students are upperclassmen and not on a meal plan.
 
+### 3.3 About a Third Show Signs of Food Insecurity {#signs-of-food-insecurity}
+
 In terms of indications of food insecurity, about **30%** agreed to some extent that they were worried of running out of food before they could afford more. These results were from a scaled question (1 being never and 5 being always) and only people who reported a 3 or above were counted in these results. About **16%** agreed to eating less to avoid running out of food before they could afford more. When looking at the results of the previous two questions, about a third (12 students, or **32%**) of our total participants displayed at least one sign of food insecurity.
 
 <Tabs>
@@ -218,9 +217,13 @@ style={{ width: '100%', border: 'none' }}
 </Tabs>
 <p className="paper-chart-caption"><strong>Figure 2.</strong> Responses to two food affordability questions about the past 30 days.<em> Source: group survey (n = 37), Datawrapper.</em></p>
 
+### 3.4 Students Know About Resources but Don’t Use Them {#awareness-vs-use}
+
 In terms of awareness of resources, almost everyone, **95%**, were familiar with CalFresh and **92%** with the A.S. Food Bank. Outside of those two resources, awareness decreases. Only about **50%** were familiar with the Basic Needs Office and only **24%** were familiar with the Miramar Food Pantry.
 
 When comparing awareness to students actually using them, all **12** of the participants who displayed at least one sign of food insecurity had heard of the A.S. food bank but **75%** of them said that they had never or rarely used it this year. None of them had used the Basic Needs Advising Center, the Miramar Pantry or meal-swipe donations more than rarely. The one exception was CalFresh as about **83%** of the 12 students had used their CalFresh benefits often or very often. We believe this could be because CalFresh is used through EBT cards which can be used very easily at a normal grocery store and fits easily into a student's regular routine while the food pantries are only open on certain dates and times in certain places.
+
+### 3.5 Time and Location Are the Biggest Barriers {#barriers}
 
 In terms of barriers, we asked our respondents if there has been any reason they have avoided getting assistance or using the resources given to them. About **52%** said that the timing or location difficulties made it harder to use food assistance. The second most common answer was being unsure about eligibility which accounted for about **47%** of respondents.
 
