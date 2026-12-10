@@ -327,7 +327,7 @@ In addition to campus tabling, farmers market-style events could be introduced t
   </figcaption>
 </figure>
 
-California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh [[13]](#ref-13). 
+California State University at Los Angeles, offers an example of a campus-run model. CSULA’s Calfresh Outreach Center partners with Eastmont Community Center to hold a farmers market on campus every Tuesday, selling fresh local produce and other goods alongside campus and community resources. The market runs from 9 am to 2 pm on their Main Walkway and accepts EBT/Calfresh [[13]](#ref-13). In the 2023-24 school year, 95 students used Market Match and CalFresh benefits to shop at the market, and Cal State LA says it helps reduce the stigma of using public benefits [[17]](#ref-17). 
 
 UCSB can collaborate with local vendors and the Goleta Farmers Market at Camino Real Marketplace, which already accepts EBT and participates in the Market Match program [[14]](#ref-14). Market Match allows eligible Calfresh participants to exchange their EBT balance for funds to purchase fresh fruits and vegetables at local farmers markets. At the Goleta and Santa Barbara Farmers Markets, eligible participants can receive up to $10 in matching funds for fresh produce and other products [[15]](#ref-15).
 
@@ -475,4 +475,6 @@ Testing these events and gathering feedback in the future would help us determin
 <a id="ref-15"></a>[15] Santa Barbara Certified Farmers Market Association, "Programs," Santa Barbara Certified Farmers Market Association. https://www.sbfarmersmarket.org/general-7.
 
 <a id="ref-16"></a>[16] M. Hsu, "Teaching Kitchen Course Helps Improve College Students' Food Security," UC Agriculture and Natural Resources. Accessed: Nov. 22, 2026. [Online]. Available: https://ucanr.edu/blog/food-blog/article/teaching-kitchen-course-helps-improve-college-students-food-security
+
+<a id="ref-17"></a>[17] California State University, Los Angeles, "Assessment 23-24: Dean of Students." [Online]. Available: https://www.calstatela.edu/studentservices/assessment-23-24-dean-students (accessed Dec. 9, 2026).
 </div>
