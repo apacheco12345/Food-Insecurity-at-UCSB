@@ -258,7 +258,7 @@ Our main recommended solution is to expand existing food resource outreach throu
       title="Which Proposed Solutions Students Picked"
       aria-label="Grouped Bars"
       id="datawrapper-chart-KWgU9"
-      src="https://datawrapper.dwcdn.net/KWgU9/2/"
+      src="https://datawrapper.dwcdn.net/KWgU9/"
       scrolling="no"
       frameBorder="0"
       width="100%"
