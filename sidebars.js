@@ -49,7 +49,6 @@ const sidebars = {
       collapsed: true,
       items: [
         { type: 'link', label: '3.1 Results', href: `${PAPER}#results`, className: 'sidebar-sublink' },
-        { type: 'link', label: '3.2 Limitations', href: `${PAPER}#limitations`, className: 'sidebar-sublink' },
       ],
     },
 
