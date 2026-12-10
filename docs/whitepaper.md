@@ -227,7 +227,7 @@ When comparing awareness to students actually using them, all **12** of the part
 
 In terms of barriers, we asked our respondents if there has been any reason they have avoided getting assistance or using the resources given to them. About **52%** said that the timing or location difficulties made it harder to use food assistance. The second most common answer was being unsure about eligibility which accounted for about **47%** of respondents.
 
-<figure className="paper-figure">
+
   <div className="standalone-chart">
     <iframe
       title="What Prevents Students from Accessing Food Assistance"
@@ -241,10 +241,8 @@ In terms of barriers, we asked our respondents if there has been any reason they
       data-external="1"
     />
 </div>
-<figcaption>
-    <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs? <em> Source: group survey (n = 34), Datawrapper.</em>
-  </figcaption>
-</figure>
+
+<p className="paper-chart-caption"><strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs? <em> Source: group survey (n = 34), Datawrapper.</em></p>
 
 
 From the results we have gathered from our survey as well as the research we have gathered on this topic, we have developed a solution that would increase student use of food resources on and off campus and help bridge the gap between awareness and utilization. When asked what proposed solution people would be most interested in, most people thought having more pop up events near the Arbor on campus would be most useful. Knowing this we have developed a more detailed plan of how we would implement more pop-up events around including free food handouts, farmer's market style events, and cooking demonstrations. More details on the solutions are mentioned in the following section "Solutions".
