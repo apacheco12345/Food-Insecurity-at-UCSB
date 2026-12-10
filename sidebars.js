@@ -49,7 +49,10 @@ const sidebars = {
       collapsed: true,
       items: [
         { type: 'link', label: '3.1 Surveying UCSB Students', href: `${PAPER}#surveyucsb`, className: 'sidebar-sublink' },
-        { type: 'link', label: '3.2 Results', href: `${PAPER}#results`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.2 Most Students Buy and Cook Their Own Food', href: `${PAPER}#results`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.3 About a Third Show Signs of Food Insecurity', href: `${PAPER}#signs-of-food-insecurity`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.4 Students Know About Resources but Don\'t Use Them', href: `${PAPER}#awareness-vs-use`, className: 'sidebar-sublink' },
+        { type: 'link', label: '3.5 Time and Location Are the Biggest Barriers', href: `${PAPER}#barriers`, className: 'sidebar-sublink' },
       ],
     },
 
