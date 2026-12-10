@@ -112,6 +112,9 @@ In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank 
 
 ## 3. Our Study {#our-study}
 
+### 3.1 Surveying UCSB Students {#surveyucsb}
+
+
 We conducted a survey of UCSB undergraduates through Google Forms, shared through our clubs, roommates, group chats, and social media. It asked about food habits, difficulty affording groceries, awareness and use of food resources, knowledge of CalFresh eligibility, barriers to finding information, and which solutions students thought would help most.
 
 We ran our own survey because most existing research focuses on other campuses, like UC Davis or schools in other states, and we wanted data specific to UCSB. Most studies also don't look at how well current resources are working. Our goal is to re-evaluate how useful UCSB's existing resources are and make them easier to use.
@@ -121,7 +124,7 @@ We got a total of 37 survey responses. Most of the people who participated in ou
 >[!note]
 >The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations. 
 
-### 3.1 Results {#results}
+### 3.2 Results {#results}
 
 
 From these responses, we found the following results:
