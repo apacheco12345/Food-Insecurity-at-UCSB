@@ -40,7 +40,7 @@ Being a college student is one of the first times young adults have to live on t
 
 Food insecurity is defined as having uncertainty about, or limited access to food. This can look like worrying about whether your groceries will last until your next paycheck or skipping meals because there is not enough money to pay for more groceries. It would make sense that food insecurity rates are high on college campuses because many students don't have the financial stability. According to the University of California's Basic Needs Annual Report of 2025, 48% of undergraduates studied at different UCs experienced food insecurity [[1]](#ref-1). While this number is high, the UC Regents have made goals to decrease that number in half through bettering their on-campus resources.
 
-UC Santa Barbara (UCSB) is one example of a college campus that already has a lot of available resources for undergraduate students fighting this issue. There is the Associated Students (A.S.) Food Bank, the Miramar Food Pantry, campus snack stations, meal swipe donations, and the Food Security and Basic Needs Advising Center, that can help students with getting the resources that they need including CalFresh and Food, Nutrition, and Basic Skills classes. The issue isn't that there aren't any resources, the issue is that there is not enough awareness of these resources.
+UC Santa Barbara (UCSB) is one example of a college campus that already has a lot of available resources for undergraduate students fighting this issue. There is the Associated Students (A.S.) Food Bank, the Miramar Food Pantry, campus snack stations, meal swipe donations, and the Food Security and Basic Needs Advising Center, that can help students with getting the resources that they need including CalFresh and Food, Nutrition, and Basic Skills classes. The issue isn't that there aren't any resources, the issue is that students who need these resources aren’t using them as much as they could be.
 
 The goal of this project is to find solutions to help advertise these resources better and bridge the gap between knowledge of these resources and actually utilizing them. To determine a solution that best fits the needs of the students, research was needed to understand the scope of the problem. We researched similar studies and analyzed the results of each to get a grasp on how other universities are dealing with this issue. A survey was also created and circulated to UCSB students in hopes of getting more specific data to address food insecurity awareness on UCSB's campus.
 
@@ -92,7 +92,7 @@ The good news is that outreach seems to work. A survey of 1,513 food pantry user
 
 Since the implementation of the A.S. Campus food bank at UCSB in 2011, rates of food insecurity have still remained high. According to an article from the Daily Nexus, food insecurity among college students rose quickly after the Covid-19 pandemic, and the A.S. Food Bank saw a big increase in clients after COVID [[10]](#ref-10). In the 2022 UC Undergraduate Experience Survey, **24%** of UCSB students had very low food security and another **19%** had low food security, so 43% total [[11]](#ref-11). A.S. Basic Needs did their own survey in 2023 and got the exact same number, **43%** of undergrads [[10]](#ref-10), which means almost half of the students on our campus are dealing with this.
 
-In the 2024 Daily Nexus article, Crystal Bach, the leader of the A.S. food bank at the time, mentions increasing funding and expanding their resources to groups who aren't on campus through a mobile food pantry that goes to Isla Vista and other parts of campus [[10]](#ref-10). We thought this was a realistic and feasible idea that could increase the number of students using the Food Bank. Since her plan was about extending outreach, we took parts of it and worked them into our own proposed solution.
+In the 2024 Daily Nexus article, Crystal Bach, the interim coordinator of the A.S. food bank at the time, mentions increasing funding and expanding their resources to groups who aren't on campus through a mobile food pantry that goes to Isla Vista and other parts of campus [[10]](#ref-10). We thought this was a realistic and feasible idea that could increase the number of students using the Food Bank. Since her plan was about extending outreach, we took parts of it and worked them into our own proposed solution.
 
 
 <figure className="paper-figure">
@@ -194,7 +194,7 @@ style={{ width: '100%', border: 'none' }}
 
 In terms of food habits, most of our respondents agreed to buying and cooking their own food. Approximately **73%** said they buy their food from grocery stores often or very often and approximately **70%** said they never eat in the dining halls, which makes sense since most of our students are upperclassmen and not on a meal plan.
 
-In terms of indications of food insecurity, about **30%** agreed to some extent that they were worried of running out of food before they could afford more. These results were from a scaled question (1 being never and 5 being always) and only people who reported a 3 or above were counted in these results. About **15%** agreed to eating less to avoid running out of food before they could afford more. When looking at the results of the previous two questions, about **30%** (12 students) of our total participants displayed at least one sign of food insecurity.
+In terms of indications of food insecurity, about **30%** agreed to some extent that they were worried of running out of food before they could afford more. These results were from a scaled question (1 being never and 5 being always) and only people who reported a 3 or above were counted in these results. About **16%** agreed to eating less to avoid running out of food before they could afford more. When looking at the results of the previous two questions, about a third (12 students, or **32%**) of our total participants displayed at least one sign of food insecurity.
 
 <Tabs>
 <TabItem value="q1" label="Worried About Affording Food" default>
@@ -220,9 +220,9 @@ style={{ width: '100%', border: 'none' }}
 
 In terms of awareness of resources, almost everyone, **95%**, were familiar with CalFresh and **92%** with the A.S. Food Bank. Outside of those two resources, awareness decreases. Only about **50%** were familiar with the Basic Needs Office and only **24%** were familiar with the Miramar Food Pantry.
 
-When comparing awareness to students actually using them, all **12** of the participants who displayed at least one sign of food insecurity had heard of the A.S. food bank but **75%** of them said that they had never or rarely used it this year. None of them had used the Basic Needs Advising Center, the Miramar Pantry or meal-swipe donations. The one exception was CalFresh as about **83%** of the 12 students had used their CalFresh benefits often or very often. We believe this could be because CalFresh is used through EBT cards which can be used very easily at a normal grocery store and fits easily into a student's regular routine while the food pantries are only open on certain dates and times in certain places.
+When comparing awareness to students actually using them, all **12** of the participants who displayed at least one sign of food insecurity had heard of the A.S. food bank but **75%** of them said that they had never or rarely used it this year. None of them had used the Basic Needs Advising Center, the Miramar Pantry or meal-swipe donations more than rarely. The one exception was CalFresh as about **83%** of the 12 students had used their CalFresh benefits often or very often. We believe this could be because CalFresh is used through EBT cards which can be used very easily at a normal grocery store and fits easily into a student's regular routine while the food pantries are only open on certain dates and times in certain places.
 
-In terms of barriers, we asked our respondents if there has been any reason they have avoided getting assistance or using the resources given to them. About **52%** said that the timing or location difficulties made it harder to use food assistance. The second most common answer was being unsure about eligibility which accounted for about **43%** of respondents.
+In terms of barriers, we asked our respondents if there has been any reason they have avoided getting assistance or using the resources given to them. About **52%** said that the timing or location difficulties made it harder to use food assistance. The second most common answer was being unsure about eligibility which accounted for about **47%** of respondents.
 
 <figure className="paper-figure">
   <div className="standalone-chart">
@@ -239,7 +239,7 @@ In terms of barriers, we asked our respondents if there has been any reason they
     />
 </div>
 <figcaption>
-    <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs? <em> Source: group survey (n = 37), Datawrapper.</em>
+    <strong>Figure 3.</strong> Which factors, if any, have made it harder for you to use food assistance programs? <em> Source: group survey (n = 34), Datawrapper.</em>
   </figcaption>
 </figure>
 
@@ -266,7 +266,7 @@ Our main recommended solution is to expand existing food resource outreach throu
   </div>
 <p className="paper-chart-caption"><strong>Figure 4.</strong> Which proposed solution students picked <em> Source: group survey (n = 37), Datawrapper.</em></p>
 
-Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through Thrive and Basic Needs, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
+Although UCSB already provides several food assistance programs, including the A.S. Food Bank, campus food pantry, and CalFresh assistance through the Basic Needs Advising Center, many students still face difficulties accessing or utilizing these resources. In order to address the gap between awareness and utilization, we propose increasing the frequency of pop-up events while introducing additional outreach opportunities in high-traffic areas on and off campus. These events include free food handouts, informational tabling, farmers market-style activities, and educational opportunities about available food assistance programs. Each part of our solution is meant to help specific barriers we found in our survey, timing and locations, confusion about how to qualify, and the stigma of using these resources.
 
 ### 4.1 Pop-up Events {#pop-up-events}
 
@@ -287,7 +287,7 @@ Although UCSB already provides several food assistance programs, including the A
 </figure>
 
 
-Pop-up events directly address the time and location barriers many students face. Instead of asking students to go out of their way to visit a pantry or office, these events would bring food and information directly to the locations students already frequent. This matters most for students who are struggling with food but not using the resources, which based on **75%** of our responses. Many of them named timing and location as the reason, and a table they walk past between classes takes away any extra trips. Similar approaches have been implemented at other California universities. University of California, Irvine (UCI), Basic Needs Center operates both a traditional food pantry and mobile food pantry that brings groceries closer to student residential communities. UCI rotates its mobile food pantry that brings groceries closer to students residentials [[12]](#ref-12). This approach allows students to access food assistance without having to travel to the main pantry.
+Pop-up events directly address the time and location barriers many students face. Instead of asking students to go out of their way to visit a pantry or office, these events would bring food and information directly to the locations students already frequent. This matters most for the at-risk students in our survey, **75%** of whom rarely or never used the Food Bank. Many of them named timing and location as the reason, and a table they walk past between classes takes away any extra trips. Similar approaches have been implemented at other California universities. University of California, Irvine (UCI), Basic Needs Center operates both a traditional food pantry and mobile food pantry that brings groceries closer to student residential communities. UCI rotates its mobile food pantry that brings groceries closer to students residentials [[12]](#ref-12). This approach allows students to access food assistance without having to travel to the main pantry.
 
 <figure className="paper-figure">
   <img
@@ -350,7 +350,7 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
 
 Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources. 
 
-Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This hecan lps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[16]](#ref-16). 
+Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This can help students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[16]](#ref-16). 
 
 Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place. Although UC Berkeley has a nutrition class, to combat the barriers stated that students face, having these demonstrations alongside pop-up events will be able to reach students who have limited time. Students could take home printed or digital recipe cards that match items currently available at the pantry, which would make it easier to try the recipe later on their own time. Offering free samples at the demonstration might encourage students who are unsure about unfamiliar ingredients. 
 
@@ -363,7 +363,7 @@ Our plan would roll out in three phases over 2027, starting small and adding mor
     src="/Food-Insecurity-at-UCSB/img/timelinefigure.png"
     alt="Implementation Timeline"
   />
-<p className="paper-chart-caption"><strong>Figure 5.</strong> Implementation timeline <em>Datawrapper.</em></p>
+<p className="paper-chart-caption"><strong>Figure 5.</strong> Implementation timeline. <em>Source: created by the authors.</em></p>
 
 ### Phase 1: Short Term (Winter 2027) – Start Weekly Pop-Ups {#phase-1}
 
@@ -393,7 +393,7 @@ The main new costs would be printing flyers, event supplies, and extra food for 
 
 Once the weekly tables are running, the second phase would add a monthly farmers market-style event in Isla Vista, organized with local vendors and the Santa Barbara Certified Farmers Market Association, with an informational table about EBT and Market Match. UCSB Dining could provide chefs and kitchen space for a few cooking demonstrations, held at the IV events and at a second table near the library. This phase extends the program to students who live off campus and aren’t on campus every day. 
 
-The Isla Vista events could be held in a central location such as Aniq’Oyo’ Park, with permission from the local park district, on a weekend or late afternoon when students aren’t in class. Each event would have three parts: 
+The Isla Vista events could be held in a central location such as Anisq’Oyo’ Park, with permission from the local park district, on a weekend or late afternoon when students aren’t in class. Each event would have three parts: 
 
 **1.** Vendor tables selling fresh produce.
 
@@ -424,9 +424,9 @@ Moving forward, by making resources more **visible, convenient, and approachable
 
 **Survey design.** We designed the survey in Google Forms. It had 19 questions in five parts: (1) food habits, including how often students get food from sources like grocery stores, dining halls, and campus pantries; (2) two questions on signs of food insecurity in the past 30 days, one about worrying about running out of food (scale of 1 to 5) and one about eating less because of cost (yes/no); (3) which UCSB food resources students had heard of, where they heard about them, how often they used each one, and what they knew about CalFresh eligibility; (4) how easy it was to find information, which barriers made resources harder to use, how students prefer to hear about resources, and which proposed solution they found most useful; and (5) demographics, including year, transfer status, housing, meal plan, and gender. Some questions allowed multiple answers and the proposed solution question allowed one. 
 
-**Sampling and distribution.** The survey was open to UCSB undergraduates and was shared in early November 2026 through our own networks, including clubs, roomates, group chats, and social media. Participation was voluntary. We received 37 responses. Most respondents were third or fourth year students (26 of 37), female (25 of 37), line in Isla Vista (29 of 37) and not on a meal plan (29 of 37). Only 3 were transfer students. 
+**Sampling and distribution.** The survey was open to UCSB undergraduates and was shared in early November 2026 through our own networks, including clubs, roommates, group chats, and social media. Participation was voluntary. We received 37 responses. Most respondents were third or fourth year students (26 of 37), female (25 of 37), live in Isla Vista (29 of 37) and not on a meal plan (29 of 37). Only 3 were transfer students. 
 
-**Analysis.** We transported the responses from Google Forms into Google Sheets. Since some questions allowed multiple selections, we used Google Sheets formulas to count and calculate the responses, then summarized the data with pivot tables. This let us break down results by question and cross reference data, such as comparing how often at risk students used each resource. We defined “at risk” students as those who rated their worry about running out of food at 3 or higher, or who said they had eaten less because they couldn’t afford food. Percentages use all 37 responses unless a question was skipped (for example, 34 students answered the barriers question). The cleaned data was then made into charts using Datawrapper. 
+**Analysis.** We exported the responses from Google Forms into Google Sheets. Since some questions allowed multiple selections, we used Google Sheets formulas to count and calculate the responses, then summarized the data with pivot tables. This let us break down results by question and cross reference data, such as comparing how often at risk students used each resource. We defined “at risk” students as those who rated their worry about running out of food at 3 or higher, or who said they had eaten less because they couldn’t afford food. Percentages use all 37 responses unless a question was skipped (for example, 34 students answered the barriers question). The cleaned data was then made into charts using Datawrapper. 
 
 
 ### B. Limitations {#limitations}
