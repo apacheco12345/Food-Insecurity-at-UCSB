@@ -121,8 +121,9 @@ We ran our own survey because most existing research focuses on other campuses, 
 
 We got a total of 37 survey responses. Most of the people who participated in our survey were upperclassmen (third or fourth year students), female, and living off campus in Isla Vista. Since we shared this survey with people we know, it doesn’t fully represent all of UCSB but still gave us some useful results. 
 
->[!note]
->The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations. 
+
+::: note The full survey methodology and limitations appears in Appendix’s sections A. Methodology and B. Limitations.
+:::
 
 ### 3.2 Most Students Buy and Cook Their Own Food {#results}
 
