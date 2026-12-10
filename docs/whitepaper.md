@@ -243,7 +243,7 @@ In terms of barriers, we asked our respondents if there has been any reason they
 
 From the results we have gathered from our survey as well as the research we have gathered on this topic, we have developed a solution that would increase student use of food resources on and off campus and help bridge the gap between awareness and utilization. When asked what proposed solution people would be most interested in, most people thought having more pop up events near the Arbor on campus would be most useful. Knowing this we have developed a more detailed plan of how we would implement more pop-up events around including free food handouts, farmer's market style events, and cooking demonstrations. More details on the solutions are mentioned in the following section "Solutions".
 
-## 4. Our Solution {#our-solution}
+## 4. Our Solution: Accessible and Convenient Food Support {#our-solution}
 
 Our main recommended solution is to expand existing food resource outreach through more frequent pop-up events on campus and in Isla Vista. This recommendation is also informed and the top pick by our survey results [Figure 4].
 
@@ -347,7 +347,7 @@ UCSB could invite vendors to organize monthly farmers market-style events in Isl
 
 Beyond just providing free food and information for pop-up events, UCSB could introduce additional events that encourage students to make better use of existing food resources. 
 
-Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This helps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[16]](#ref-16). 
+Cooking demonstrations could be organized in collaboration with dining hall chefs or other campus food services. These demonstrations could focus on preparing simple, affordable meals using ingredients that students can access through food assistance programs. This hecan lps students who worry about their groceries running out, since they can learn how to make the most of what they will be able to get from the food bank or pantries. At UC Berkeley, students who took a nutrition class with a hands-on teaching kitchen had less food insecurity and less stress afterwards [[16]](#ref-16). 
 
 Cooking lessons could be held at the campus pop-up events as well as near the food bank and food pantry to make it easy for students to pick up groceries and learn new recipes in one place. Although UC Berkeley has a nutrition class, to combat the barriers stated that students face, having these demonstrations alongside pop-up events will be able to reach students who have limited time. Students could take home printed or digital recipe cards that match items currently available at the pantry, which would make it easier to try the recipe later on their own time. Offering free samples at the demonstration might encourage students who are unsure about unfamiliar ingredients. 
 
